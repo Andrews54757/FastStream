@@ -14,8 +14,7 @@ export class DownloadManager {
     this.downloaders = [];
     this.paused = false;
     this.speedTestBuffer = [];
-    this.speedTestSeen = [];
-    this.speedTestCount = 0;
+    this.speedTestSeen = new Set();
     this.testing = true;
     this.lastSpeed = 0;
     this.lastFailed = 0;
@@ -230,6 +229,8 @@ export class DownloadManager {
         const ind = this.downloaders.indexOf(downloader);
         if (ind !== -1) {
           this.downloaders.splice(ind, 1);
+          this.speedTestSeen.clear();
+          this.speedTestBuffer = [];
           this.client.resetFailed();
           console.log('Downloader failed, removing downloader and trying again');
         }
@@ -237,27 +238,24 @@ export class DownloadManager {
     }
 
     if (this.testing) {
-      const ind = this.downloaders.indexOf(downloader);
-      if (ind !== -1) {
+      if (this.downloaders.includes(downloader)) {
         if (entry.status === DownloadStatus.DOWNLOAD_FAILED && !entry.aborted) {
           this.failed++;
           if (this.failed >= 4) {
             console.log('Speed test failed');
             this.testing = false;
           }
-        } else {
-          if (!this.speedTestSeen[ind] && downloader.getSpeed()) {
-            this.speedTestCount++;
+        } else if (entry.status === DownloadStatus.DOWNLOAD_COMPLETE && !entry.aborted) {
+          const measuredSpeed = downloader.getSpeed();
+          if (Number.isFinite(measuredSpeed) && measuredSpeed > 0) {
+            this.speedTestSeen.add(downloader);
           }
-          this.speedTestSeen[ind] = true;
-
-
-          if (this.speedTestCount >= this.downloaders.length) {
+          if (this.speedTestSeen.size === this.downloaders.length) {
             let speed = this.getSpeed();
-
-            this.speedTestBuffer.push(speed);
-            this.speedTestSeen = [];
-            this.speedTestCount = 0;
+            this.speedTestSeen.clear();
+            if (Number.isFinite(speed) && speed > 0) {
+              this.speedTestBuffer.push(speed);
+            }
 
             if (this.speedTestBuffer.length >= 3) {
               speed = this.speedTestBuffer.reduce((a, b) => a + b, 0) / this.speedTestBuffer.length;
@@ -332,8 +330,7 @@ export class DownloadManager {
     this.testing = true;
     this.downloaders = [];
     this.speedTestBuffer = [];
-    this.speedTestSeen = [];
-    this.speedTestCount = 0;
+    this.speedTestSeen.clear();
     this.lastSpeed = 0;
 
     this.failed = 0;
