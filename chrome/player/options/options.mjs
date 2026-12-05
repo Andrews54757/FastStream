@@ -6,6 +6,7 @@ import {WebUtils} from '../utils/WebUtils.mjs';
 import {DefaultOptions} from './defaults/DefaultOptions.mjs';
 import {Localize} from '../modules/Localize.mjs';
 import {OptionsStore} from './OptionsStore.mjs';
+import {SideNav} from './SideNav.mjs';
 import {resetSearch, searchWithQuery, initsearch} from '../utils/SearchUtils.mjs';
 
 import {UpdateChecker} from '../utils/UpdateChecker.mjs'; // SPLICER:NO_UPDATE_CHECKER:REMOVE_LINE
@@ -558,6 +559,8 @@ function optionChanged() {
   OptionsStore.replace(Options);
 }
 
+const sideNav = new SideNav('setupsection');
+
 const versionDiv = document.getElementById('version');
 versionDiv.textContent = `FastStream v${EnvUtils.getVersion()}`;
 
@@ -572,9 +575,14 @@ OptionsStore.subscribe(() => loadOptions(OptionsStore.get()));
 if (EnvUtils.isExtension()) {
   // The setup hint is only needed until the optional userScripts permission is granted
   const setupSection = document.getElementById('setupsection');
+  const setupNavItem = document.querySelector('.nav-item[data-section="setupsection"]');
   try {
     chrome.permissions.contains({permissions: ['userScripts']}, (granted) => {
-      if (!chrome.runtime.lastError && granted) setupSection.style.display = 'none';
+      if (!chrome.runtime.lastError && granted) {
+        setupSection.style.display = 'none';
+        setupNavItem.hidden = true;
+        if (setupNavItem.classList.contains('active')) sideNav.activate('section-video');
+      }
     });
   } catch (e) {
     // permissions API unavailable: keep the hint visible

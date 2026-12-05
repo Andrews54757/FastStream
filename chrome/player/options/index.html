@@ -45,6 +45,18 @@
         <button id="feedback-no" data-i18n="options_feedback_no"></button>
     </div>
 
+    <div class="options-shell">
+    <nav id="sidenav" class="side-nav">
+        <button class="nav-item" data-section="setupsection" data-i18n="options_setup_header"></button>
+        <button class="nav-item" data-section="section-video" data-i18n="options_video_header"></button>
+        <button class="nav-item" data-section="section-general" data-i18n="options_general_header"></button>
+        <button class="nav-item" data-section="section-keybinds" data-i18n="options_keybinds_header"></button>
+        <button class="nav-item" data-section="section-autourl" data-i18n="options_autourl_header"></button>
+        <button class="nav-item" data-section="section-pattern" data-i18n="options_pattern_header"></button>
+        <button class="nav-item" data-section="section-export" data-i18n="options_export_header"></button>
+        <button class="nav-item" data-section="section-help" data-i18n="options_help_header"></button>
+    </nav>
+
     <main class="options-layout">
         <section class="options-section" id="setupsection">
             <div class="section-heading">
@@ -58,7 +70,7 @@
             </ul>
         </section>
 
-        <section class="options-section" data-search-section="video">
+        <section class="options-section" id="section-video" data-search-section="video">
             <div class="section-heading">
                 <h1 data-i18n="options_video_header"></h1>
                 <span class="section-count" aria-live="polite"></span>
@@ -157,7 +169,7 @@
             </div>
         </section>
 
-        <section class="options-section" data-search-section="general">
+        <section class="options-section" id="section-general" data-search-section="general">
             <div class="section-heading">
                 <h1 data-i18n="options_general_header"></h1>
                 <span class="section-count" aria-live="polite"></span>
@@ -369,7 +381,7 @@
 
 
 
-        <section class="options-section" data-search-section="keybinds">
+        <section class="options-section" id="section-keybinds" data-search-section="keybinds">
             <div class="section-heading">
                 <h1 data-i18n="options_keybinds_header"></h1>
                 <span class="section-count" aria-live="polite"></span>
@@ -382,7 +394,7 @@
             <div id="keybindslist"></div>
         </section>
 
-        <section class="options-section">
+        <section class="options-section" id="section-autourl">
             <div class="section-heading">
                 <h1 data-i18n="options_autourl_header"></h1>
             </div>
@@ -392,7 +404,7 @@
             <textarea id="autoEnableURLs" data-i18n-label="options_autourl_body"></textarea>
         </section>
 
-        <section class="options-section">
+        <section class="options-section" id="section-pattern">
             <div class="section-heading">
                 <h1 data-i18n="options_pattern_header"></h1>
             </div>
@@ -403,7 +415,7 @@
             <textarea id="customSourcePatterns" data-i18n-label="options_pattern_body"></textarea>
         </section>
 
-        <section class="options-section">
+        <section class="options-section" id="section-export">
             <div class="section-heading">
                 <h1 data-i18n="options_export_header"></h1>
             </div>
@@ -412,7 +424,7 @@
             <button id="export" data-i18n="options_export"></button>
         </section>
 
-        <section class="options-section">
+        <section class="options-section" id="section-help">
             <div class="section-heading">
                 <h1 data-i18n="options_help_header"></h1>
             </div>
@@ -427,6 +439,7 @@
                 target="_blank" data-i18n="options_help_feedback"></a>
         </section>
     </main>
+    </div>
 
     <script src='../i18n.mjs' charset="UTF-8" type="module"></script>
     <script src='options.mjs' type="module"></script>
