@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Configuration"
+    },
+    "options_setup_body": {
+        "message": "Pour utiliser les userscripts, activez une autorisation facultative :"
+    },
+    "options_setup_step1": {
+        "message": "Ouvrez about:addons et sélectionnez cette extension."
+    },
+    "options_setup_step2": {
+        "message": "Ouvrez l'onglet Autorisations."
+    },
+    "options_setup_step3": {
+        "message": "Sous Facultatif, activez « Autoriser des scripts tiers non vérifiés à accéder à vos données »."
     }
 }

@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Configuración"
+    },
+    "options_setup_body": {
+        "message": "Para usar userscripts, activa un permiso opcional:"
+    },
+    "options_setup_step1": {
+        "message": "Abre about:addons y selecciona esta extensión."
+    },
+    "options_setup_step2": {
+        "message": "Abre la pestaña Permisos."
+    },
+    "options_setup_step3": {
+        "message": "En Opcional, activa \"Permitir que scripts de terceros no verificados accedan a tus datos\"."
     }
 }

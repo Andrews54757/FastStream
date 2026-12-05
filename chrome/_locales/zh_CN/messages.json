@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "设置"
+    },
+    "options_setup_body": {
+        "message": "要使用用户脚本，请启用一项可选权限："
+    },
+    "options_setup_step1": {
+        "message": "打开 about:addons 并选择此扩展。"
+    },
+    "options_setup_step2": {
+        "message": "打开“权限”选项卡。"
+    },
+    "options_setup_step3": {
+        "message": "在“可选”下，开启“允许未经验证的第三方脚本访问您的数据”。"
     }
 }

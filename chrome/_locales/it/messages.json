@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Configurazione"
+    },
+    "options_setup_body": {
+        "message": "Per usare gli userscript, attiva un permesso facoltativo:"
+    },
+    "options_setup_step1": {
+        "message": "Apri about:addons e seleziona questa estensione."
+    },
+    "options_setup_step2": {
+        "message": "Apri la scheda Permessi."
+    },
+    "options_setup_step3": {
+        "message": "In Facoltativi, attiva \"Consenti a script di terze parti non verificati di accedere ai tuoi dati\"."
     }
 }

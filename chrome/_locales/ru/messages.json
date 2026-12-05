@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Настройка"
+    },
+    "options_setup_body": {
+        "message": "Чтобы использовать пользовательские скрипты, включите необязательное разрешение:"
+    },
+    "options_setup_step1": {
+        "message": "Откройте about:addons и выберите это расширение."
+    },
+    "options_setup_step2": {
+        "message": "Откройте вкладку «Разрешения»."
+    },
+    "options_setup_step3": {
+        "message": "В разделе «Необязательные» включите «Разрешить непроверенным сторонним скриптам доступ к вашим данным»."
     }
 }

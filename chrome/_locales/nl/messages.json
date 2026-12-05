@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Instellen"
+    },
+    "options_setup_body": {
+        "message": "Schakel een optionele machtiging in om userscripts te gebruiken:"
+    },
+    "options_setup_step1": {
+        "message": "Open about:addons en selecteer deze extensie."
+    },
+    "options_setup_step2": {
+        "message": "Open het tabblad Machtigingen."
+    },
+    "options_setup_step3": {
+        "message": "Zet onder Optioneel \"Niet-geverifieerde scripts van derden toegang geven tot je gegevens\" aan."
     }
 }

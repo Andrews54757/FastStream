@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "セットアップ"
+    },
+    "options_setup_body": {
+        "message": "ユーザースクリプトを使うには、オプションの権限を有効にします:"
+    },
+    "options_setup_step1": {
+        "message": "about:addons を開き、この拡張機能を選択します。"
+    },
+    "options_setup_step2": {
+        "message": "「権限」タブを開きます。"
+    },
+    "options_setup_step3": {
+        "message": "「オプション」で「未検証のサードパーティ製スクリプトによるデータへのアクセスを許可する」をオンにします。"
     }
 }

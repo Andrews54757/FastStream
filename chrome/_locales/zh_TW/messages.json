@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "設定"
+    },
+    "options_setup_body": {
+        "message": "若要使用使用者腳本，請啟用一項選用權限："
+    },
+    "options_setup_step1": {
+        "message": "開啟 about:addons 並選擇此擴充功能。"
+    },
+    "options_setup_step2": {
+        "message": "開啟「權限」分頁。"
+    },
+    "options_setup_step3": {
+        "message": "在「選用」下，開啟「允許未經驗證的第三方腳本存取您的資料」。"
     }
 }

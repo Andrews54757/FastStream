@@ -570,6 +570,16 @@ if (parent !== window) {
 OptionsStore.subscribe(() => loadOptions(OptionsStore.get()));
 
 if (EnvUtils.isExtension()) {
+  // The setup hint is only needed until the optional userScripts permission is granted
+  const setupSection = document.getElementById('setupsection');
+  try {
+    chrome.permissions.contains({permissions: ['userScripts']}, (granted) => {
+      if (!chrome.runtime.lastError && granted) setupSection.style.display = 'none';
+    });
+  } catch (e) {
+    // permissions API unavailable: keep the hint visible
+  }
+
   // Also refresh when becoming visible to catch recent changes
   const o = new IntersectionObserver(([entry]) => {
     if (entry.isIntersecting) loadOptions(OptionsStore.get());

@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Persediaan"
+    },
+    "options_setup_body": {
+        "message": "Untuk menggunakan skrip pengguna, dayakan kebenaran pilihan:"
+    },
+    "options_setup_step1": {
+        "message": "Buka about:addons dan pilih sambungan ini."
+    },
+    "options_setup_step2": {
+        "message": "Buka tab Kebenaran."
+    },
+    "options_setup_step3": {
+        "message": "Di bawah Pilihan, hidupkan \"Benarkan skrip pihak ketiga yang belum disahkan mengakses data anda\"."
     }
 }

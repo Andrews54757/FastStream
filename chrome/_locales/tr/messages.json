@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Kurulum"
+    },
+    "options_setup_body": {
+        "message": "Userscript kullanmak için isteğe bağlı bir izni aç:"
+    },
+    "options_setup_step1": {
+        "message": "about:addons sayfasını aç ve bu eklentiyi seç."
+    },
+    "options_setup_step2": {
+        "message": "Permissions (İzinler) sekmesine gir."
+    },
+    "options_setup_step3": {
+        "message": "Optional altında \"Doğrulanmamış üçüncü taraf betiklerinin verilerinize erişmesine izin ver\" seçeneğini aç."
     }
 }

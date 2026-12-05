@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Penyiapan"
+    },
+    "options_setup_body": {
+        "message": "Untuk menggunakan userscript, aktifkan izin opsional:"
+    },
+    "options_setup_step1": {
+        "message": "Buka about:addons dan pilih ekstensi ini."
+    },
+    "options_setup_step2": {
+        "message": "Buka tab Izin."
+    },
+    "options_setup_step3": {
+        "message": "Di bawah Opsional, aktifkan \"Izinkan skrip pihak ketiga yang belum diverifikasi mengakses data Anda\"."
     }
 }

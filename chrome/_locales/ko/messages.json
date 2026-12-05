@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "설정"
+    },
+    "options_setup_body": {
+        "message": "사용자 스크립트를 사용하려면 선택 권한을 켜세요:"
+    },
+    "options_setup_step1": {
+        "message": "about:addons를 열고 이 확장 프로그램을 선택하세요."
+    },
+    "options_setup_step2": {
+        "message": "권한 탭을 여세요."
+    },
+    "options_setup_step3": {
+        "message": "선택 사항에서 \"확인되지 않은 서드파티 스크립트가 내 데이터에 접근하도록 허용\"을 켜세요."
     }
 }

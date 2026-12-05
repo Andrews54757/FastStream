@@ -1201,5 +1201,20 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Einrichtung"
+    },
+    "options_setup_body": {
+        "message": "Um Userscripts zu nutzen, aktiviere eine optionale Berechtigung:"
+    },
+    "options_setup_step1": {
+        "message": "Öffne about:addons und wähle diese Erweiterung."
+    },
+    "options_setup_step2": {
+        "message": "Öffne den Tab „Berechtigungen“."
+    },
+    "options_setup_step3": {
+        "message": "Aktiviere unter „Optional“: „Nicht verifizierten Skripten von Drittanbietern den Zugriff auf Ihre Daten erlauben“."
     }
 }

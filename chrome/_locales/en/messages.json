@@ -1201,5 +1201,20 @@
     },
     "ytslowdown_ok": {
         "message": "OK"
+    },
+    "options_setup_header": {
+        "message": "Setup"
+    },
+    "options_setup_body": {
+        "message": "To use userscripts, enable an optional permission:"
+    },
+    "options_setup_step1": {
+        "message": "Open about:addons and select this extension."
+    },
+    "options_setup_step2": {
+        "message": "Open the Permissions tab."
+    },
+    "options_setup_step3": {
+        "message": "Under Optional, turn on \"Allow unverified third-party scripts to access your data\"."
     }
 }
