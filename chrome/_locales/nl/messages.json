@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Actie bij drievoudige klik"
     },
+    "options_general_clickdelay": {
+        "message": "Vertraging van de klikactie (ms, 0 = direct)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Niets doen"
     },
@@ -1198,5 +1201,62 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Instellen"
+    },
+    "options_setup_body": {
+        "message": "Schakel een optionele machtiging in om userscripts te gebruiken:"
+    },
+    "options_setup_step1": {
+        "message": "Open about:addons en selecteer deze extensie."
+    },
+    "options_setup_step2": {
+        "message": "Open het tabblad Machtigingen."
+    },
+    "options_setup_step3": {
+        "message": "Zet onder Optioneel \"Niet-geverifieerde scripts van derden toegang geven tot je gegevens\" aan."
+    },
+    "options_video_color_header": {
+        "message": "Kleur"
+    },
+    "options_video_other_header": {
+        "message": "Overig"
+    },
+    "options_youtubelike_header": {
+        "message": "YouTube-achtig"
+    },
+    "options_youtubelike_body": {
+        "message": "Spelerbediening in YouTube-stijl: minder knoppen, de drie puntjes openen deze opties, het tandwiel kiest de resolutie en het volume stopt bij 100%. Alles hieronder geldt alleen als dit is ingeschakeld."
+    },
+    "options_youtubelike_enable": {
+        "message": "YouTube-achtige speler inschakelen"
+    },
+    "options_youtubelike_codec": {
+        "message": "Voorkeur voor videocodec"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Alles (gedetailleerd)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Downloadhoeveelheid: grootte"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Downloadhoeveelheid: duur (seconden, 0 = geen limiet)"
+    },
+    "options_youtubelike_min": {
+        "message": "Min."
+    },
+    "options_youtubelike_max": {
+        "message": "Max."
     }
 }

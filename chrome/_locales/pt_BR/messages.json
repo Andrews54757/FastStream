@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Ação de clique triplo"
     },
+    "options_general_clickdelay": {
+        "message": "Atraso da ação de clique (ms, 0 = imediato)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Não fazer nada"
     },
@@ -1198,5 +1201,62 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Configuração"
+    },
+    "options_setup_body": {
+        "message": "Para usar userscripts, ative uma permissão opcional:"
+    },
+    "options_setup_step1": {
+        "message": "Abra about:addons e selecione esta extensão."
+    },
+    "options_setup_step2": {
+        "message": "Abra a aba Permissões."
+    },
+    "options_setup_step3": {
+        "message": "Em Opcional, ative \"Permitir que scripts de terceiros não verificados acessem seus dados\"."
+    },
+    "options_video_color_header": {
+        "message": "Cor"
+    },
+    "options_video_other_header": {
+        "message": "Outros"
+    },
+    "options_youtubelike_header": {
+        "message": "Estilo YouTube"
+    },
+    "options_youtubelike_body": {
+        "message": "Controles do player no estilo do YouTube: menos botões, os três pontos abrem estas opções, a engrenagem escolhe a resolução e o volume para em 100%. Tudo abaixo só vale enquanto isto estiver ativado."
+    },
+    "options_youtubelike_enable": {
+        "message": "Ativar player no estilo do YouTube"
+    },
+    "options_youtubelike_codec": {
+        "message": "Preferência de codec de vídeo"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Todos (detalhado)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Quantidade de download: tamanho"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Quantidade de download: duração (segundos, 0 = sem limite)"
+    },
+    "options_youtubelike_min": {
+        "message": "Mín."
+    },
+    "options_youtubelike_max": {
+        "message": "Máx."
     }
 }

@@ -137,6 +137,30 @@ export class InterfaceController {
     this.toolManager.updateToolVisibility();
   }
 
+  /**
+   * Switches the YouTube-like player controls on or off.
+   * @param {boolean} enabled
+   */
+  setYoutubeLike(enabled) {
+    enabled = !!enabled;
+    document.body.classList.toggle('youtube-like', enabled);
+    this.volumeControls.limitToMaxVolume();
+    this.toolManager.setYoutubeLike(enabled);
+    this.videoQualityChanger.updateQualityLevels(this.client);
+  }
+
+  /**
+   * Opens the in-player options window (or the options page with shift).
+   * @param {MouseEvent} e
+   */
+  openOptions(e) {
+    if (e.shiftKey) {
+      chrome.runtime.openOptionsPage();
+    } else {
+      this.optionsWindow.toggleUI();
+    }
+  }
+
   openTimeline() {
     this.progressBar.startPreciseMode(true);
   }
@@ -448,6 +472,7 @@ export class InterfaceController {
         clickCount = 1;
       }
       clearTimeout(clickTimeout);
+      const clickDelay = Math.max(0, Number(this.client.options.clickDelay) || 0);
       clickTimeout = setTimeout(() => {
         clickTimeout = null;
 
@@ -484,7 +509,7 @@ export class InterfaceController {
             this.toggleHide();
             break;
         }
-      }, clickCount < 3 ? 300 : 0);
+      }, clickCount < 3 ? clickDelay : 0);
     });
     DOMElements.hideButton.addEventListener('click', () => {
       DOMElements.hideButton.blur();
@@ -518,11 +543,7 @@ export class InterfaceController {
     }, false);
 
     DOMElements.settingsButton.addEventListener('click', (e) => {
-      if (e.shiftKey) {
-        chrome.runtime.openOptionsPage();
-      } else {
-        this.optionsWindow.toggleUI();
-      }
+      this.openOptions(e);
       e.stopPropagation();
     });
     WebUtils.setupTabIndex(DOMElements.settingsButton);
@@ -561,6 +582,13 @@ export class InterfaceController {
     WebUtils.setupTabIndex(DOMElements.skipBackwardButton);
 
     DOMElements.moreButton.addEventListener('click', (e) => {
+      if (this.client.options.youtubeLike) {
+        // YouTube-like: the three dots open the options instead of the extra tools popup
+        this.closeAllMenus(true);
+        this.openOptions(e);
+        e.stopPropagation();
+        return;
+      }
       if (!DOMElements.extraTools.classList.contains('visible')) {
         this.closeAllMenus(true);
         DOMElements.extraTools.classList.add('visible');

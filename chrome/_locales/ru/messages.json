@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Действие по тройному клику"
     },
+    "options_general_clickdelay": {
+        "message": "Задержка действия клика (мс, 0 = мгновенно)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Ничего не делать"
     },
@@ -1198,5 +1201,62 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Настройка"
+    },
+    "options_setup_body": {
+        "message": "Чтобы использовать пользовательские скрипты, включите необязательное разрешение:"
+    },
+    "options_setup_step1": {
+        "message": "Откройте about:addons и выберите это расширение."
+    },
+    "options_setup_step2": {
+        "message": "Откройте вкладку «Разрешения»."
+    },
+    "options_setup_step3": {
+        "message": "В разделе «Необязательные» включите «Разрешить непроверенным сторонним скриптам доступ к вашим данным»."
+    },
+    "options_video_color_header": {
+        "message": "Цвет"
+    },
+    "options_video_other_header": {
+        "message": "Прочее"
+    },
+    "options_youtubelike_header": {
+        "message": "Как на YouTube"
+    },
+    "options_youtubelike_body": {
+        "message": "Элементы управления плеера в стиле YouTube: меньше кнопок, три точки открывают эти настройки, шестерёнка выбирает разрешение, а громкость ограничена 100%. Всё ниже действует только при включении этого режима."
+    },
+    "options_youtubelike_enable": {
+        "message": "Включить плеер в стиле YouTube"
+    },
+    "options_youtubelike_codec": {
+        "message": "Предпочитаемый видеокодек"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Все (подробно)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Объём загрузки: размер"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Объём загрузки: длительность (секунды, 0 = без ограничений)"
+    },
+    "options_youtubelike_min": {
+        "message": "Мин."
+    },
+    "options_youtubelike_max": {
+        "message": "Макс."
     }
 }

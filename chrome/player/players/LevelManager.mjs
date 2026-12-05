@@ -14,6 +14,7 @@ export class LevelManager {
     this.prioritizedAudioContainer = 'mp4';
 
     this.prioritizedVideoCodec = null;
+    this.codecFamilyPreference = 'all';
     this.prioritizedAudioCodec = null;
 
     this.shouldPreferDRCAudio = true;
@@ -91,6 +92,28 @@ export class LevelManager {
   setPrioritizedAudioContainer(container) {
     this.prioritizedAudioContainer = container;
     this.savePreferences();
+  }
+
+  /**
+   * Sets the preferred codec family (all, av1, h264, webm) used when picking a video level.
+   * @param {string} family
+   */
+  setCodecFamilyPreference(family) {
+    this.codecFamilyPreference = family || 'all';
+  }
+
+  /**
+   * Classifies a level as av1, h264, webm or other.
+   * @param {Object} level
+   * @return {string}
+   */
+  static getCodecFamily(level) {
+    const codec = (level.videoCodec || '').toLowerCase();
+    const mime = (level.mimeType || '').toLowerCase();
+    if (codec.startsWith('av01') || codec.includes('av1')) return 'av1';
+    if (codec.startsWith('avc') || codec.includes('h264')) return 'h264';
+    if (mime.includes('webm') || codec.startsWith('vp')) return 'webm';
+    return 'other';
   }
 
   setPrioritizedVideoCodec(codec) {
@@ -201,6 +224,14 @@ export class LevelManager {
     // Sort by quality match
     desiredHeight = desiredHeight || this.getDesiredVideoHeight();
     availableLevels = this.matchQuality(availableLevels, desiredHeight);
+
+    // Prefer the configured codec family (YouTube-like), when the best resolution offers it
+    if (this.codecFamilyPreference !== 'all' && availableLevels.length > 0) {
+      const familyLevels = availableLevels.filter((level) => LevelManager.getCodecFamily(level) === this.codecFamilyPreference);
+      if (familyLevels.length > 0 && familyLevels[0].height === availableLevels[0].height) {
+        availableLevels = familyLevels;
+      }
+    }
 
     // Prioritize mp4 levels
     const containerLevels = availableLevels.filter((level) => {

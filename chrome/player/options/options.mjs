@@ -6,6 +6,8 @@ import {WebUtils} from '../utils/WebUtils.mjs';
 import {DefaultOptions} from './defaults/DefaultOptions.mjs';
 import {Localize} from '../modules/Localize.mjs';
 import {OptionsStore} from './OptionsStore.mjs';
+import {SideNav} from './SideNav.mjs';
+import {VideoCodecPreferences} from './defaults/VideoCodecPreferences.mjs';
 import {resetSearch, searchWithQuery, initsearch} from '../utils/SearchUtils.mjs';
 
 import {UpdateChecker} from '../utils/UpdateChecker.mjs'; // SPLICER:NO_UPDATE_CHECKER:REMOVE_LINE
@@ -38,6 +40,13 @@ const exportButton = document.getElementById('export');
 const clickAction = document.getElementById('clickaction');
 const dblclickAction = document.getElementById('dblclickaction');
 const tplclickAction = document.getElementById('tplclickaction');
+const clickDelay = document.getElementById('clickdelay');
+const youtubeLike = document.getElementById('youtubelike');
+const videoCodec = document.getElementById('videocodec');
+const ytMinSize = document.getElementById('ytminsize');
+const ytMaxSize = document.getElementById('ytmaxsize');
+const ytMinDuration = document.getElementById('ytminduration');
+const ytMaxDuration = document.getElementById('ytmaxduration');
 const visChangeAction = document.getElementById('vischangeaction');
 const customSourcePatterns = document.getElementById('customSourcePatterns');
 const showWhenMiniSelected = document.getElementById('showWhenMiniSelected');
@@ -104,6 +113,12 @@ async function loadOptions(newOptions) {
   maxSpeed.value = StringUtils.getSpeedString(Options.maxSpeed, true);
   maxSize.value = StringUtils.getSizeString(Options.maxVideoSize);
   seekStepSize.value = Math.round(Options.seekStepSize * 100) / 100;
+  clickDelay.value = Options.clickDelay;
+  youtubeLike.checked = !!Options.youtubeLike;
+  ytMinSize.value = StringUtils.getSizeString(Options.minVideoSize);
+  ytMaxSize.value = StringUtils.getSizeString(Options.maxVideoSize);
+  ytMinDuration.value = Options.minVideoDuration;
+  ytMaxDuration.value = Options.maxVideoDuration;
   customSourcePatterns.value = Options.customSourcePatterns || '';
   miniSize.value = Options.miniSize;
   storeProgress.checked = !!Options.storeProgress;
@@ -116,6 +131,7 @@ async function loadOptions(newOptions) {
   setSelectMenuValue(clickAction, Options.singleClickAction);
   setSelectMenuValue(dblclickAction, Options.doubleClickAction);
   setSelectMenuValue(tplclickAction, Options.tripleClickAction);
+  setSelectMenuValue(videoCodec, Options.videoCodecPreference);
   setSelectMenuValue(visChangeAction, Options.visChangeAction);
   setSelectMenuValue(colorTheme, Options.colorTheme);
   setSelectMenuValue(miniPos, Options.miniPos);
@@ -224,6 +240,11 @@ createSelectMenu(dblclickAction, Object.values(ClickActions), Options.doubleClic
 
 createSelectMenu(tplclickAction, Object.values(ClickActions), Options.tripleClickAction, 'options_general_clickaction', (e) => {
   Options.tripleClickAction = e.target.value;
+  optionChanged();
+});
+
+createSelectMenu(videoCodec, Object.values(VideoCodecPreferences), Options.videoCodecPreference, 'options_youtubelike_codec', (e) => {
+  Options.videoCodecPreference = e.target.value;
   optionChanged();
 });
 
@@ -433,6 +454,49 @@ maxSize.addEventListener('change', () => {
   // parse value, number unit
   Options.maxVideoSize = StringUtils.getSizeValue(maxSize.value);
   maxSize.value = StringUtils.getSizeString(Options.maxVideoSize);
+  ytMaxSize.value = maxSize.value;
+  optionChanged();
+});
+
+youtubeLike.addEventListener('change', () => {
+  Options.youtubeLike = youtubeLike.checked;
+  optionChanged();
+});
+
+ytMinSize.addEventListener('change', () => {
+  Options.minVideoSize = Math.max(0, StringUtils.getSizeValue(ytMinSize.value));
+  ytMinSize.value = StringUtils.getSizeString(Options.minVideoSize);
+  optionChanged();
+});
+
+ytMaxSize.addEventListener('change', () => {
+  // same option as the maximum size in the general settings
+  Options.maxVideoSize = StringUtils.getSizeValue(ytMaxSize.value);
+  ytMaxSize.value = StringUtils.getSizeString(Options.maxVideoSize);
+  maxSize.value = ytMaxSize.value;
+  optionChanged();
+});
+
+function readSeconds(input) {
+  const value = parseInt(input.value);
+  input.value = isNaN(value) ? 0 : Math.max(0, value);
+  return parseInt(input.value);
+}
+
+ytMinDuration.addEventListener('change', () => {
+  Options.minVideoDuration = readSeconds(ytMinDuration);
+  optionChanged();
+});
+
+ytMaxDuration.addEventListener('change', () => {
+  Options.maxVideoDuration = readSeconds(ytMaxDuration);
+  optionChanged();
+});
+
+clickDelay.addEventListener('change', () => {
+  const value = parseInt(clickDelay.value);
+  Options.clickDelay = isNaN(value) ? 180 : Math.max(0, value);
+  clickDelay.value = Options.clickDelay;
   optionChanged();
 });
 
@@ -549,6 +613,8 @@ function optionChanged() {
   OptionsStore.replace(Options);
 }
 
+const sideNav = new SideNav('setupsection');
+
 const versionDiv = document.getElementById('version');
 versionDiv.textContent = `FastStream v${EnvUtils.getVersion()}`;
 
@@ -561,6 +627,21 @@ if (parent !== window) {
 OptionsStore.subscribe(() => loadOptions(OptionsStore.get()));
 
 if (EnvUtils.isExtension()) {
+  // The setup hint is only needed until the optional userScripts permission is granted
+  const setupSection = document.getElementById('setupsection');
+  const setupNavItem = document.querySelector('.nav-item[data-section="setupsection"]');
+  try {
+    chrome.permissions.contains({permissions: ['userScripts']}, (granted) => {
+      if (!chrome.runtime.lastError && granted) {
+        setupSection.style.display = 'none';
+        setupNavItem.hidden = true;
+        if (setupNavItem.classList.contains('active')) sideNav.activate('section-video');
+      }
+    });
+  } catch (e) {
+    // permissions API unavailable: keep the hint visible
+  }
+
   // Also refresh when becoming visible to catch recent changes
   const o = new IntersectionObserver(([entry]) => {
     if (entry.isIntersecting) loadOptions(OptionsStore.get());
