@@ -23,7 +23,7 @@ export const DefaultOptions = {
   defaultYoutubeClient: YoutubeClients.WEB,
   defaultQuality: `Auto`,
   colorTheme: ColorThemes.DEFAULT,
-  autoEnableURLs: [],
+  autoEnableURLs: ['https://www.youtube.com/watch'],
   customSourcePatterns: ``,
   keybinds: DefaultKeybinds,
   videoBrightness: 1,
