@@ -7306,5 +7306,41 @@
         "tr": "Optional altında \"Doğrulanmamış üçüncü taraf betiklerinin verilerinize erişmesine izin ver\" seçeneğini aç.",
         "zh_CN": "在“可选”下，开启“允许未经验证的第三方脚本访问您的数据”。",
         "zh_TW": "在「選用」下，開啟「允許未經驗證的第三方腳本存取您的資料」。"
+    },
+    "options_video_color_header": {
+        "de": "Farbe",
+        "en": "Color",
+        "es": "Color",
+        "fr": "Couleur",
+        "id": "Warna",
+        "it": "Colore",
+        "ja": "色",
+        "ko": "색상",
+        "ms": "Warna",
+        "nl": "Kleur",
+        "pl": "Kolor",
+        "pt_BR": "Cor",
+        "ru": "Цвет",
+        "tr": "Renk",
+        "zh_CN": "颜色",
+        "zh_TW": "顏色"
+    },
+    "options_video_other_header": {
+        "de": "Sonstiges",
+        "en": "Other",
+        "es": "Otros",
+        "fr": "Autre",
+        "id": "Lainnya",
+        "it": "Altro",
+        "ja": "その他",
+        "ko": "기타",
+        "ms": "Lain-lain",
+        "nl": "Overig",
+        "pl": "Inne",
+        "pt_BR": "Outros",
+        "ru": "Прочее",
+        "tr": "Diğer",
+        "zh_CN": "其他",
+        "zh_TW": "其他"
     }
 }

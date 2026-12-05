@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "선택 사항에서 \"확인되지 않은 서드파티 스크립트가 내 데이터에 접근하도록 허용\"을 켜세요."
+    },
+    "options_video_color_header": {
+        "message": "색상"
+    },
+    "options_video_other_header": {
+        "message": "기타"
     }
 }

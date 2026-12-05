@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "W sekcji Opcjonalne włącz „Zezwalaj niezweryfikowanym skryptom stron trzecich na dostęp do moich danych”."
+    },
+    "options_video_color_header": {
+        "message": "Kolor"
+    },
+    "options_video_other_header": {
+        "message": "Inne"
     }
 }

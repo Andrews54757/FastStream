@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "En Opcional, activa \"Permitir que scripts de terceros no verificados accedan a tus datos\"."
+    },
+    "options_video_color_header": {
+        "message": "Color"
+    },
+    "options_video_other_header": {
+        "message": "Otros"
     }
 }

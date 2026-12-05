@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "Sous Facultatif, activez « Autoriser des scripts tiers non vérifiés à accéder à vos données »."
+    },
+    "options_video_color_header": {
+        "message": "Couleur"
+    },
+    "options_video_other_header": {
+        "message": "Autre"
     }
 }

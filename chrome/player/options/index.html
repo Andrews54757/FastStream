@@ -83,21 +83,8 @@
                 <option value="0">
             </datalist>
 
+            <h2 class="subsection-heading" data-i18n="options_video_color_header"></h2>
             <div class="options-with-range-table">
-                <div class="video-option search-target-remove" data-option="videoZoom">
-                    <div class="label search-target-text" data-i18n="options_video_zoom"></div>
-                    <input class="number" type="text" data-i18n-label="options_video_zoom"></input>
-                    <input class="range" type="range" min="0" max="200" value="1" step="1" list="snap-hundred"
-                        data-i18n-label="options_video_zoom"></input>
-                </div>
-
-                <div class="video-option search-target-remove" data-option="videoDelay" data-unit="ms" data-multiplier="1" data-nolimits="true">
-                    <div class="label search-target-text" data-i18n="options_video_delay"></div>
-                    <input class="number" type="text" data-i18n-label="options_video_delay"></input>
-                    <input class="range" type="range" min="-1000" max="1000" value="0" step="1" list="snap-zero"
-                        data-i18n-label="options_video_delay"></input>
-                </div>
-
                 <div class="video-option search-target-remove" data-option="videoBrightness">
                     <div class="label search-target-text" data-i18n="options_video_brightness"></div>
                     <input class="number" type="text" data-i18n-label="options_video_brightness"></input>
@@ -151,11 +138,6 @@
                 </div>
 
                 <div class="option search-target-remove grid2" style="margin-top: 5px">
-                    <div class="label search-target-text" data-i18n="options_video_aspect_ratio" style="margin-left: 0px"></div>
-                    <div class="select" id="videoAspectRatio" data-i18n-label="options_video_aspect_ratio"></div>
-                </div>
-
-                <div class="option search-target-remove grid2" style="margin-top: 5px">
                     <div class="label search-target-text" data-i18n="options_video_daltonizer_type" style="margin-left: 0px"></div>
                     <div class="select" id="daltonizerType" data-i18n-label="options_video_daltonizer_type"></div>
                 </div>
@@ -166,6 +148,28 @@
                     <input class="range" type="range" min="0" max="100" value="0" step="1"
                         data-i18n-label="options_video_daltonizer_strength"></input>
                 </div>
+            </div>
+            <h2 class="subsection-heading" data-i18n="options_video_other_header"></h2>
+            <div class="options-with-range-table">
+                <div class="video-option search-target-remove" data-option="videoZoom">
+                    <div class="label search-target-text" data-i18n="options_video_zoom"></div>
+                    <input class="number" type="text" data-i18n-label="options_video_zoom"></input>
+                    <input class="range" type="range" min="0" max="200" value="1" step="1" list="snap-hundred"
+                        data-i18n-label="options_video_zoom"></input>
+                </div>
+
+                <div class="video-option search-target-remove" data-option="videoDelay" data-unit="ms" data-multiplier="1" data-nolimits="true">
+                    <div class="label search-target-text" data-i18n="options_video_delay"></div>
+                    <input class="number" type="text" data-i18n-label="options_video_delay"></input>
+                    <input class="range" type="range" min="-1000" max="1000" value="0" step="1" list="snap-zero"
+                        data-i18n-label="options_video_delay"></input>
+                </div>
+
+                <div class="option search-target-remove grid2" style="margin-top: 5px">
+                    <div class="label search-target-text" data-i18n="options_video_aspect_ratio" style="margin-left: 0px"></div>
+                    <div class="select" id="videoAspectRatio" data-i18n-label="options_video_aspect_ratio"></div>
+                </div>
+
             </div>
         </section>
 

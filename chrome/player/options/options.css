@@ -682,3 +682,8 @@ body.search-active .options-section.nav-inactive {
   visibility: visible;
   pointer-events: auto;
 }
+
+.subsection-heading {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: 1.15em;
+}

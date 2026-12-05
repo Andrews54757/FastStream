@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "In Facoltativi, attiva \"Consenti a script di terze parti non verificati di accedere ai tuoi dati\"."
+    },
+    "options_video_color_header": {
+        "message": "Colore"
+    },
+    "options_video_other_header": {
+        "message": "Altro"
     }
 }

@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "在“可选”下，开启“允许未经验证的第三方脚本访问您的数据”。"
+    },
+    "options_video_color_header": {
+        "message": "颜色"
+    },
+    "options_video_other_header": {
+        "message": "其他"
     }
 }

@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "В разделе «Необязательные» включите «Разрешить непроверенным сторонним скриптам доступ к вашим данным»."
+    },
+    "options_video_color_header": {
+        "message": "Цвет"
+    },
+    "options_video_other_header": {
+        "message": "Прочее"
     }
 }

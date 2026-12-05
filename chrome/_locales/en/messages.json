@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "Under Optional, turn on \"Allow unverified third-party scripts to access your data\"."
+    },
+    "options_video_color_header": {
+        "message": "Color"
+    },
+    "options_video_other_header": {
+        "message": "Other"
     }
 }

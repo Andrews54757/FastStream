@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "在「選用」下，開啟「允許未經驗證的第三方腳本存取您的資料」。"
+    },
+    "options_video_color_header": {
+        "message": "顏色"
+    },
+    "options_video_other_header": {
+        "message": "其他"
     }
 }

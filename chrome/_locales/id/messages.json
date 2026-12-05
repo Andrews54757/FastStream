@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "Di bawah Opsional, aktifkan \"Izinkan skrip pihak ketiga yang belum diverifikasi mengakses data Anda\"."
+    },
+    "options_video_color_header": {
+        "message": "Warna"
+    },
+    "options_video_other_header": {
+        "message": "Lainnya"
     }
 }

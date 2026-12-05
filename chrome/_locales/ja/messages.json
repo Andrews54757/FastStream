@@ -1216,5 +1216,11 @@
     },
     "options_setup_step3": {
         "message": "「オプション」で「未検証のサードパーティ製スクリプトによるデータへのアクセスを許可する」をオンにします。"
+    },
+    "options_video_color_header": {
+        "message": "色"
+    },
+    "options_video_other_header": {
+        "message": "その他"
     }
 }
