@@ -43,6 +43,7 @@ export const DefaultOptions = {
   singleClickAction: ClickActions.PLAY_PAUSE,
   doubleClickAction: ClickActions.FULLSCREEN,
   tripleClickAction: ClickActions.HIDE_CONTROLS,
+  clickDelay: 180, // ms to wait for additional clicks before running a click action
   visChangeAction: VisChangeActions.NOTHING,
   miniSize: 0.25,
   miniPos: MiniplayerPositions.BOTTOM_RIGHT,

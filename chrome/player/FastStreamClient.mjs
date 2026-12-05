@@ -69,6 +69,7 @@ export class FastStreamClient extends EventEmitter {
       singleClickAction: ClickActions.HIDE_CONTROLS,
       doubleClickAction: ClickActions.PLAY_PAUSE,
       tripleClickAction: ClickActions.FULLSCREEN,
+      clickDelay: 180,
       visChangeAction: VisChangeActions.NOTHING,
       defaultYoutubeClient: YoutubeClients.WEB,
       miniSize: 0.25,
@@ -331,6 +332,7 @@ export class FastStreamClient extends EventEmitter {
     this.options.singleClickAction = options.singleClickAction;
     this.options.doubleClickAction = options.doubleClickAction;
     this.options.tripleClickAction = options.tripleClickAction;
+    this.options.clickDelay = options.clickDelay;
     this.options.visChangeAction = options.visChangeAction;
     this.options.miniSize = options.miniSize;
     this.options.miniPos = options.miniPos;

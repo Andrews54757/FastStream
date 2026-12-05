@@ -5939,6 +5939,24 @@
         "zh_CN": "三击操作",
         "zh_TW": "三擊動作"
     },
+    "options_general_clickdelay": {
+        "en": "Click action delay (ms, 0 = instant)",
+        "de": "Klick-Aktion Verzögerung (ms, 0 = sofort)",
+        "es": "Retraso de la acción de clic (ms, 0 = inmediato)",
+        "fr": "Délai de l'action du clic (ms, 0 = immédiat)",
+        "id": "Penundaan aksi klik (md, 0 = instan)",
+        "it": "Ritardo dell'azione del clic (ms, 0 = immediato)",
+        "ja": "クリック動作の遅延 (ミリ秒、0 = 即時)",
+        "ko": "클릭 동작 지연 (ms, 0 = 즉시)",
+        "ms": "Kelewatan tindakan klik (ms, 0 = serta-merta)",
+        "nl": "Vertraging van de klikactie (ms, 0 = direct)",
+        "pl": "Opóźnienie akcji kliknięcia (ms, 0 = natychmiast)",
+        "pt_BR": "Atraso da ação de clique (ms, 0 = imediato)",
+        "ru": "Задержка действия клика (мс, 0 = мгновенно)",
+        "tr": "Tıklama eylemi gecikmesi (ms, 0 = anında)",
+        "zh_CN": "点击操作延迟（毫秒，0 = 立即）",
+        "zh_TW": "點擊動作延遲（毫秒，0 = 立即）"
+    },
     "options_general_clickaction_nothing": {
         "en": "Do nothing",
         "de": "Nichts tun",

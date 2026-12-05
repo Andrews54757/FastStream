@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Aksi klik tiga kali"
     },
+    "options_general_clickdelay": {
+        "message": "Penundaan aksi klik (md, 0 = instan)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Jangan lakukan apa-apa"
     },

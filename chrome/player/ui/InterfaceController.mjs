@@ -448,6 +448,7 @@ export class InterfaceController {
         clickCount = 1;
       }
       clearTimeout(clickTimeout);
+      const clickDelay = Math.max(0, Number(this.client.options.clickDelay) || 0);
       clickTimeout = setTimeout(() => {
         clickTimeout = null;
 
@@ -484,7 +485,7 @@ export class InterfaceController {
             this.toggleHide();
             break;
         }
-      }, clickCount < 3 ? 300 : 0);
+      }, clickCount < 3 ? clickDelay : 0);
     });
     DOMElements.hideButton.addEventListener('click', () => {
       DOMElements.hideButton.blur();

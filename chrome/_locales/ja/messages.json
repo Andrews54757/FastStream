@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "トリプルクリック時のアクション"
     },
+    "options_general_clickdelay": {
+        "message": "クリック動作の遅延 (ミリ秒、0 = 即時)"
+    },
     "options_general_clickaction_nothing": {
         "message": "何もしない"
     },

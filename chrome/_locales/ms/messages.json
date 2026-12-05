@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Triple click action"
     },
+    "options_general_clickdelay": {
+        "message": "Kelewatan tindakan klik (ms, 0 = serta-merta)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Do nothing"
     },

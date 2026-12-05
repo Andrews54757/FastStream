@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Actie bij drievoudige klik"
     },
+    "options_general_clickdelay": {
+        "message": "Vertraging van de klikactie (ms, 0 = direct)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Niets doen"
     },

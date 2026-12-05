@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Ação de clique triplo"
     },
+    "options_general_clickdelay": {
+        "message": "Atraso da ação de clique (ms, 0 = imediato)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Não fazer nada"
     },

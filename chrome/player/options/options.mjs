@@ -38,6 +38,7 @@ const exportButton = document.getElementById('export');
 const clickAction = document.getElementById('clickaction');
 const dblclickAction = document.getElementById('dblclickaction');
 const tplclickAction = document.getElementById('tplclickaction');
+const clickDelay = document.getElementById('clickdelay');
 const visChangeAction = document.getElementById('vischangeaction');
 const customSourcePatterns = document.getElementById('customSourcePatterns');
 const showWhenMiniSelected = document.getElementById('showWhenMiniSelected');
@@ -104,6 +105,7 @@ async function loadOptions(newOptions) {
   maxSpeed.value = StringUtils.getSpeedString(Options.maxSpeed, true);
   maxSize.value = StringUtils.getSizeString(Options.maxVideoSize);
   seekStepSize.value = Math.round(Options.seekStepSize * 100) / 100;
+  clickDelay.value = Options.clickDelay;
   customSourcePatterns.value = Options.customSourcePatterns || '';
   miniSize.value = Options.miniSize;
   storeProgress.checked = !!Options.storeProgress;
@@ -433,6 +435,13 @@ maxSize.addEventListener('change', () => {
   // parse value, number unit
   Options.maxVideoSize = StringUtils.getSizeValue(maxSize.value);
   maxSize.value = StringUtils.getSizeString(Options.maxVideoSize);
+  optionChanged();
+});
+
+clickDelay.addEventListener('change', () => {
+  const value = parseInt(clickDelay.value);
+  Options.clickDelay = isNaN(value) ? 180 : Math.max(0, value);
+  clickDelay.value = Options.clickDelay;
   optionChanged();
 });
 

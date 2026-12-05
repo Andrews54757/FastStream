@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "三擊動作"
     },
+    "options_general_clickdelay": {
+        "message": "點擊動作延遲（毫秒，0 = 立即）"
+    },
     "options_general_clickaction_nothing": {
         "message": "不執行任何動作"
     },

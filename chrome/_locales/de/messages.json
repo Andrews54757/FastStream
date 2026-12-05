@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Dreifach-Klick Aktion"
     },
+    "options_general_clickdelay": {
+        "message": "Klick-Aktion Verzögerung (ms, 0 = sofort)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Nichts tun"
     },

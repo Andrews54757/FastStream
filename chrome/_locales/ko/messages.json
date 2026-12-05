@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "트리플 클릭 동작"
     },
+    "options_general_clickdelay": {
+        "message": "클릭 동작 지연 (ms, 0 = 즉시)"
+    },
     "options_general_clickaction_nothing": {
         "message": "아무 작업도 하지 않음"
     },
