@@ -1,5 +1,6 @@
 import {Localize} from '../../modules/Localize.mjs';
 import {EventEmitter} from '../../modules/eventemitter.mjs';
+import {LevelManager} from '../../players/LevelManager.mjs';
 import {DOMElements} from '../DOMElements.mjs';
 
 export class VideoQualityChanger extends EventEmitter {
@@ -135,6 +136,106 @@ export class VideoQualityChanger extends EventEmitter {
     return map;
   }
 
+  /**
+   * Rounds a resolution to the usual "p" name, e.g. 1920x960 becomes 1080p.
+   * The larger of the height-based and the width-based match wins, so wide
+   * cinema crops keep the name of the full frame width.
+   * @param {number} width
+   * @param {number} height
+   * @return {string|null} The label, or null when the size is unknown.
+   */
+  static getResolutionLabel(width, height) {
+    if (!(width > 0) || !(height > 0)) {
+      return null;
+    }
+    const heights = [144, 240, 360, 480, 720, 1080, 1440, 2160, 4320];
+    const widths = [256, 426, 640, 854, 1280, 1920, 2560, 3840, 7680];
+    const nearest = (value, list) => list.reduce((best, candidate) => {
+      return Math.abs(Math.log(candidate / value)) < Math.abs(Math.log(best / value)) ? candidate : best;
+    });
+    const byHeight = nearest(Math.min(width, height), heights);
+    const byWidth = heights[widths.indexOf(nearest(Math.max(width, height), widths))];
+    return Math.max(byHeight, byWidth) + 'p';
+  }
+
+  static getCodecName(level) {
+    const family = LevelManager.getCodecFamily(level);
+    if (family === 'av1') return 'AV1';
+    if (family === 'h264') return 'H264';
+    if (family === 'webm') return /^vp9|^vp09/i.test(level.videoCodec || '') ? 'VP9' : 'WebM';
+    return level.videoCodec || '?';
+  }
+
+  /**
+   * YouTube-like quality list: plain "1080p" entries, or with the codec preference set to
+   * all, every level on its own line with codec, container and bitrate.
+   * @param {Object} client
+   * @param {Array} levels - Video levels, already filtered by language.
+   * @param {string} currentVideoLevelID
+   */
+  updateYoutubeLikeList(client, levels, currentVideoLevelID) {
+    const preference = client.options.videoCodecPreference;
+    const detailed = preference === 'all';
+    const unknownLabel = Localize.getMessage('player_quality_unknown');
+    const labelOf = (level) => {
+      let label = VideoQualityChanger.getResolutionLabel(level.width, level.height);
+      if (!label && level.id === currentVideoLevelID) {
+        label = VideoQualityChanger.getResolutionLabel(client.videoWidth, client.videoHeight);
+      }
+      return label || unknownLabel;
+    };
+
+    let entries;
+    if (detailed) {
+      entries = levels.map((level) => {
+        const mimeParts = (level.mimeType || '').split('/');
+        const parts = [labelOf(level), VideoQualityChanger.getCodecName(level)];
+        if (mimeParts.length >= 2) parts.push(mimeParts[1]);
+        parts.push(`${Math.round(level.bitrate / 1000)} kbps`);
+        return {text: parts.join(' · '), levels: [level], all: [level]};
+      });
+    } else {
+      const groups = new Map();
+      levels.forEach((level) => {
+        const label = labelOf(level);
+        if (!groups.has(label)) groups.set(label, []);
+        groups.get(label).push(level);
+      });
+      entries = Array.from(groups.entries()).map(([label, group]) => {
+        const preferred = group.filter((level) => LevelManager.getCodecFamily(level) === preference);
+        return {text: label, levels: preferred.length > 0 ? preferred : group, all: group};
+      });
+    }
+
+    const heightOf = (entry) => Math.max(...entry.all.map((level) => level.height || 0));
+    entries.sort((a, b) => (heightOf(b) - heightOf(a)) || (b.all[0].bitrate - a.all[0].bitrate));
+
+    DOMElements.videoSourceList.replaceChildren();
+    entries.forEach((entry) => {
+      const element = document.createElement('div');
+      element.classList.add('fluid_video_source_list_item');
+      if (entry.all.some((level) => level.id === currentVideoLevelID)) {
+        element.classList.add('source_active');
+      }
+      const text = document.createElement('span');
+      text.textContent = entry.text;
+      element.appendChild(text);
+      element.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const chosen = entry.levels.length === 1 ? entry.levels[0] : client.getLevelManager().pickVideoLevel(entry.levels, null, true);
+        if (!chosen || chosen.id === client.getCurrentVideoLevelID()) {
+          return;
+        }
+        Array.from(DOMElements.videoSourceList.getElementsByClassName('source_active')).forEach((active) => {
+          active.classList.remove('source_active');
+        });
+        this.emit('qualityChanged', chosen, true);
+        element.classList.add('source_active');
+      });
+      DOMElements.videoSourceList.appendChild(element);
+    });
+  }
+
   updateQualityLevels(client) {
     const videoLevels = client.getVideoLevels();
     if (!videoLevels || videoLevels.size < 1) {
@@ -144,8 +245,13 @@ export class VideoQualityChanger extends EventEmitter {
       DOMElements.videoSource.classList.remove('hidden');
     }
 
-    const videoLevelsByDimensions = this.groupLevelsByDimensions(client.getLevelManager().filterVideoLevelsByLanguage(Array.from(videoLevels.values())));
     const currentVideoLevelID = client.getCurrentVideoLevelID();
+    if (client.options.youtubeLike) {
+      this.updateYoutubeLikeList(client, client.getLevelManager().filterVideoLevelsByLanguage(Array.from(videoLevels.values())), currentVideoLevelID);
+      return;
+    }
+
+    const videoLevelsByDimensions = this.groupLevelsByDimensions(client.getLevelManager().filterVideoLevelsByLanguage(Array.from(videoLevels.values())));
 
     DOMElements.videoSourceList.replaceChildren();
 

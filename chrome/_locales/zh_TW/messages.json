@@ -1222,5 +1222,41 @@
     },
     "options_video_other_header": {
         "message": "其他"
+    },
+    "options_youtubelike_header": {
+        "message": "類 YouTube"
+    },
+    "options_youtubelike_body": {
+        "message": "YouTube 風格的播放器控制項：按鈕更少，三個點開啟這些選項，齒輪用於選擇解析度，音量最高為 100%。下方所有設定僅在啟用後生效。"
+    },
+    "options_youtubelike_enable": {
+        "message": "啟用類 YouTube 播放器"
+    },
+    "options_youtubelike_codec": {
+        "message": "影片編解碼器偏好"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "全部（詳細）"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "下載量：大小"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "下載量：長度（秒，0 = 不限）"
+    },
+    "options_youtubelike_min": {
+        "message": "最小"
+    },
+    "options_youtubelike_max": {
+        "message": "最大"
     }
 }

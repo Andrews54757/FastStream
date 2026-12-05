@@ -6,6 +6,7 @@ import {ColorThemes} from './ColorThemes.mjs';
 import {DaltonizerTypes} from './DaltonizerTypes.mjs';
 import {DefaultKeybinds} from './DefaultKeybinds.mjs';
 import {MiniplayerPositions} from './MiniplayerPositions.mjs';
+import {VideoCodecPreferences} from './VideoCodecPreferences.mjs';
 import {VisChangeActions} from './VisChangeActions.mjs';
 
 export const DefaultOptions = {
@@ -44,6 +45,12 @@ export const DefaultOptions = {
   doubleClickAction: ClickActions.FULLSCREEN,
   tripleClickAction: ClickActions.HIDE_CONTROLS,
   clickDelay: 180, // ms to wait for additional clicks before running a click action
+  // For now it only switches on the YouTube-like player controls below.
+  youtubeLike: false,
+  videoCodecPreference: VideoCodecPreferences.ALL, // YouTube-like: which codec to list/pick
+  minVideoSize: 0, // YouTube-like: bytes to keep downloaded at least
+  minVideoDuration: 0, // YouTube-like: seconds to keep downloaded at least
+  maxVideoDuration: 0, // YouTube-like: seconds to keep downloaded at most, 0 = no limit
   visChangeAction: VisChangeActions.NOTHING,
   miniSize: 0.25,
   miniPos: MiniplayerPositions.BOTTOM_RIGHT,

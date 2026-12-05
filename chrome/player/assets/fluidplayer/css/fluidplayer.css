@@ -3348,3 +3348,168 @@ input.crosstalk_calculator_input {
     -webkit-appearance: none;
     margin: 0;
 }
+
+/* ---- YouTube-like mode (body.youtube-like, see the "YouTube-like" options) ---- */
+
+/* Volume tops out at 100%, so the slider is a third as wide and has no 100% marker */
+body.youtube-like {
+    --volume-block-width: 70px;
+}
+
+.youtube-like .unity_volume_marker {
+    display: none;
+}
+
+/* The quality button becomes a gear, like on YouTube */
+.fluid_button_video_source .quality-gear {
+    display: none;
+}
+
+.youtube-like .fluid_button_video_source .quality-sd,
+.youtube-like .fluid_button_video_source .quality-hd,
+.youtube-like .fluid_button_video_source .quality-fhd,
+.youtube-like .fluid_button_video_source .quality-2k,
+.youtube-like .fluid_button_video_source .quality-4k,
+.youtube-like .fluid_button_video_source .quality-8k {
+    display: none !important;
+}
+
+.youtube-like .fluid_button_video_source .quality-gear {
+    display: inline-block;
+}
+
+/* YouTube-style controls: translucent pills floating over the video.
+   Buttons are border-box so their size is what is written here. */
+body.youtube-like {
+    --yt-pill: rgba(0, 0, 0, 0.3);
+    --yt-pill-hover: rgba(255, 255, 255, 0.18);
+}
+
+.youtube-like .fluid_video_wrapper.fluid_player_layout_default .fluid_controls_container {
+    height: 62px;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.3));
+}
+
+.youtube-like .expanded.controls_visible .fluid_controls_container {
+    height: 142px;
+}
+
+.youtube-like .fluid_controls_container .fluid_controls_progress_container {
+    left: 12px;
+    right: 12px;
+    top: 8px;
+}
+
+.youtube-like .fluid_controls_bottom_container {
+    top: 19px;
+    left: 12px;
+    right: 12px;
+    height: 36px;
+}
+
+.youtube-like .fluid_controls_bottom_container .fluid_controls_left,
+.youtube-like .fluid_controls_bottom_container .tools_container_left {
+    gap: 6px;
+}
+
+/* Round play / previous / next buttons */
+.youtube-like .fluid_controls_container .fluid_controls_bottom_container .fluid_control_playpause,
+.youtube-like .fluid_controls_container .fluid_controls_bottom_container .fluid_button_previous,
+.youtube-like .fluid_controls_container .fluid_controls_bottom_container .fluid_button_next {
+    box-sizing: border-box;
+    height: 36px;
+    width: 36px;
+    padding: 8px;
+    border-radius: 50%;
+    background: var(--yt-pill);
+}
+
+/* Volume: a round mute button that grows into a pill when hovered */
+.youtube-like .fluid_controls_bottom_container .volume_block {
+    height: 36px;
+    align-items: center;
+    border-radius: 18px;
+    background: var(--yt-pill);
+}
+
+.youtube-like .fluid_controls_bottom_container .volume_block .fluid_control_mute {
+    box-sizing: border-box;
+    height: 36px;
+    width: 36px;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+/* Time pill */
+.youtube-like .fluid_video_wrapper.fluid_player_layout_default .fluid_controls_container .fluid_control_duration {
+    box-sizing: border-box;
+    height: 36px;
+    line-height: 36px;
+    padding: 0 14px;
+    border-radius: 18px;
+    background: var(--yt-pill);
+    font-size: 13px;
+}
+
+/* The right-hand buttons share one pill */
+.youtube-like .fluid_controls_bottom_container .fluid_controls_right {
+    height: 36px;
+    padding: 0 12px;
+    gap: 8px;
+    align-items: center;
+    border-radius: 18px;
+    background: var(--yt-pill);
+}
+
+.youtube-like .fluid_controls_bottom_container .fluid_controls_right .fluid_button {
+    box-sizing: border-box;
+    height: 36px;
+    width: 36px;
+    padding: 6px;
+    border-radius: 50%;
+}
+
+.youtube-like .fluid_controls_bottom_container .fluid_controls_right .fluid_button:hover {
+    background: var(--yt-pill-hover);
+}
+
+/* Keep dialogs (settings etc.) fully above the taller control bar */
+.youtube-like .popwindow {
+    bottom: 74px;
+}
+
+.youtube-like .expanded.controls_visible .popwindow {
+    bottom: 154px;
+}
+
+/* The current chapter: a pill to the right of the time, like on YouTube */
+.youtube-like .status_message.status_chapter {
+    box-sizing: border-box;
+    height: 36px;
+    line-height: 36px;
+    max-width: 280px;
+    margin-left: 6px;
+    padding: 0 14px;
+    border-radius: 18px;
+    background: var(--yt-pill);
+    color: #fff;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.youtube-like .status_message.status_chapter::after {
+    content: " \203A";
+    font-size: 16px;
+}
+
+/* Hover preview: chapter name above the time */
+.youtube-like .fluid_controls_progress_container .seek_preview {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Status texts (download info, chapter) share the pills' 36px row so all text is centred on one line */
+.youtube-like .fluid_controls_left .status_message {
+    height: 36px;
+    line-height: 36px;
+}

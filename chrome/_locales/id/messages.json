@@ -1222,5 +1222,41 @@
     },
     "options_video_other_header": {
         "message": "Lainnya"
+    },
+    "options_youtubelike_header": {
+        "message": "Gaya YouTube"
+    },
+    "options_youtubelike_body": {
+        "message": "Kontrol pemutar bergaya YouTube: tombol lebih sedikit, tiga titik membuka opsi ini, ikon roda gigi memilih resolusi, dan volume berhenti di 100%. Semua pengaturan di bawah hanya berlaku saat ini diaktifkan."
+    },
+    "options_youtubelike_enable": {
+        "message": "Aktifkan pemutar bergaya YouTube"
+    },
+    "options_youtubelike_codec": {
+        "message": "Preferensi codec video"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Semua (terperinci)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Jumlah unduhan: ukuran"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Jumlah unduhan: durasi (detik, 0 = tanpa batas)"
+    },
+    "options_youtubelike_min": {
+        "message": "Min"
+    },
+    "options_youtubelike_max": {
+        "message": "Maks"
     }
 }

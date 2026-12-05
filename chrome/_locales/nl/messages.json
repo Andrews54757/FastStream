@@ -1222,5 +1222,41 @@
     },
     "options_video_other_header": {
         "message": "Overig"
+    },
+    "options_youtubelike_header": {
+        "message": "YouTube-achtig"
+    },
+    "options_youtubelike_body": {
+        "message": "Spelerbediening in YouTube-stijl: minder knoppen, de drie puntjes openen deze opties, het tandwiel kiest de resolutie en het volume stopt bij 100%. Alles hieronder geldt alleen als dit is ingeschakeld."
+    },
+    "options_youtubelike_enable": {
+        "message": "YouTube-achtige speler inschakelen"
+    },
+    "options_youtubelike_codec": {
+        "message": "Voorkeur voor videocodec"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Alles (gedetailleerd)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Downloadhoeveelheid: grootte"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Downloadhoeveelheid: duur (seconden, 0 = geen limiet)"
+    },
+    "options_youtubelike_min": {
+        "message": "Min."
+    },
+    "options_youtubelike_max": {
+        "message": "Max."
     }
 }

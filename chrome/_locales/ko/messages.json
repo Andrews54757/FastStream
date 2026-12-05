@@ -1222,5 +1222,41 @@
     },
     "options_video_other_header": {
         "message": "기타"
+    },
+    "options_youtubelike_header": {
+        "message": "YouTube 스타일"
+    },
+    "options_youtubelike_body": {
+        "message": "YouTube 스타일 플레이어 컨트롤: 버튼이 줄어들고, 점 세 개가 이 옵션을 열며, 톱니바퀴로 해상도를 고르고, 음량은 100%에서 멈춥니다. 아래 항목은 이 기능을 켠 동안에만 적용됩니다."
+    },
+    "options_youtubelike_enable": {
+        "message": "YouTube 스타일 플레이어 사용"
+    },
+    "options_youtubelike_codec": {
+        "message": "비디오 코덱 우선순위"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "모두 (상세)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "다운로드 양: 크기"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "다운로드 양: 길이 (초, 0 = 제한 없음)"
+    },
+    "options_youtubelike_min": {
+        "message": "최소"
+    },
+    "options_youtubelike_max": {
+        "message": "최대"
     }
 }

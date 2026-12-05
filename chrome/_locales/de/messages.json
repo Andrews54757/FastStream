@@ -1222,5 +1222,41 @@
     },
     "options_video_other_header": {
         "message": "Sonstiges"
+    },
+    "options_youtubelike_header": {
+        "message": "YouTube-ähnlich"
+    },
+    "options_youtubelike_body": {
+        "message": "Bedienelemente im YouTube-Stil: weniger Schaltflächen, die drei Punkte öffnen diese Einstellungen, das Zahnrad wählt die Auflösung und die Lautstärke endet bei 100 %. Alles unten gilt nur, solange dies aktiviert ist."
+    },
+    "options_youtubelike_enable": {
+        "message": "YouTube-ähnlichen Player aktivieren"
+    },
+    "options_youtubelike_codec": {
+        "message": "Video-Codec Präferenz"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Alle (detailliert)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Download-Menge: Größe"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Download-Menge: Dauer (Sekunden, 0 = unbegrenzt)"
+    },
+    "options_youtubelike_min": {
+        "message": "Min"
+    },
+    "options_youtubelike_max": {
+        "message": "Max"
     }
 }

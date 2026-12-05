@@ -1222,5 +1222,41 @@
     },
     "options_video_other_header": {
         "message": "Autre"
+    },
+    "options_youtubelike_header": {
+        "message": "Style YouTube"
+    },
+    "options_youtubelike_body": {
+        "message": "Commandes du lecteur façon YouTube : moins de boutons, les trois points ouvrent ces options, la roue dentée choisit la résolution et le volume s'arrête à 100 %. Tout ce qui suit ne s'applique que lorsque ce mode est activé."
+    },
+    "options_youtubelike_enable": {
+        "message": "Activer le lecteur façon YouTube"
+    },
+    "options_youtubelike_codec": {
+        "message": "Codec vidéo préféré"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Tous (détaillé)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Quantité de téléchargement : taille"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Quantité de téléchargement : durée (secondes, 0 = illimité)"
+    },
+    "options_youtubelike_min": {
+        "message": "Min."
+    },
+    "options_youtubelike_max": {
+        "message": "Max."
     }
 }

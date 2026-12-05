@@ -19,6 +19,7 @@ import {SecureMemory} from './modules/SecureMemory.mjs';
 import {CSSFilterUtils} from './utils/CSSFilterUtils.mjs';
 import {DaltonizerTypes} from './options/defaults/DaltonizerTypes.mjs';
 import {AspectRatios} from './options/defaults/AspectRatios.mjs';
+import {VideoCodecPreferences} from './options/defaults/VideoCodecPreferences.mjs';
 import {Utils} from './utils/Utils.mjs';
 import {DefaultToolSettings} from './options/defaults/ToolSettings.mjs';
 import {AudioAnalyzer} from './modules/analyzer/AudioAnalyzer.mjs';
@@ -70,6 +71,11 @@ export class FastStreamClient extends EventEmitter {
       doubleClickAction: ClickActions.PLAY_PAUSE,
       tripleClickAction: ClickActions.FULLSCREEN,
       clickDelay: 180,
+      youtubeLike: false,
+      videoCodecPreference: VideoCodecPreferences.ALL,
+      minVideoSize: 0,
+      minVideoDuration: 0,
+      maxVideoDuration: 0,
       visChangeAction: VisChangeActions.NOTHING,
       defaultYoutubeClient: YoutubeClients.WEB,
       miniSize: 0.25,
@@ -333,6 +339,11 @@ export class FastStreamClient extends EventEmitter {
     this.options.doubleClickAction = options.doubleClickAction;
     this.options.tripleClickAction = options.tripleClickAction;
     this.options.clickDelay = options.clickDelay;
+    this.options.youtubeLike = options.youtubeLike;
+    this.options.videoCodecPreference = options.videoCodecPreference;
+    this.options.minVideoSize = options.minVideoSize;
+    this.options.minVideoDuration = options.minVideoDuration;
+    this.options.maxVideoDuration = options.maxVideoDuration;
     this.options.visChangeAction = options.visChangeAction;
     this.options.miniSize = options.miniSize;
     this.options.miniPos = options.miniPos;
@@ -399,10 +410,13 @@ export class FastStreamClient extends EventEmitter {
       this.interfaceController.requestMiniplayer(true);
     }
 
+    this.levelManager.setCodecFamilyPreference(this.options.youtubeLike ? this.options.videoCodecPreference : VideoCodecPreferences.ALL);
+
     if (options.toolSettings) {
       this.options.toolSettings = options.toolSettings;
-      this.interfaceController.updateToolVisibility();
     }
+    // Also refreshes the tool layout, the quality list and the volume range
+    this.interfaceController.setYoutubeLike(this.options.youtubeLike);
 
     this.updateHasDownloadSpace();
     this.interfaceController.updateAutoNextIndicator();
@@ -686,8 +700,18 @@ export class FastStreamClient extends EventEmitter {
       }
       if (bitrate && this.duration) {
         let storageAvailable = (this.storageAvailable * 8) * 0.6;
+        const physicalLimit = storageAvailable;
         if (this.options.maxVideoSize > 0 && this.options.maxVideoSize * 8 < storageAvailable) {
           storageAvailable = this.options.maxVideoSize * 8;
+        }
+        if (this.options.youtubeLike) {
+          // Download at most maxVideoDuration seconds, but never less than minVideoSize
+          // bytes or minVideoDuration seconds: the minimums win over the maximums.
+          if (this.options.maxVideoDuration > 0) {
+            storageAvailable = Math.min(storageAvailable, this.options.maxVideoDuration * bitrate * 1.1);
+          }
+          const floor = Math.min(Math.max(this.options.minVideoSize * 8, this.options.minVideoDuration * bitrate * 1.1), physicalLimit);
+          storageAvailable = Math.max(storageAvailable, floor);
         }
 
         const canBufferTime = storageAvailable / bitrate / 1.1;

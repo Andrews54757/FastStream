@@ -687,3 +687,36 @@ body.search-active .options-section.nav-inactive {
   margin: var(--space-4) 0 var(--space-2);
   font-size: 1.15em;
 }
+
+/* Min / max input pairs (YouTube-like download amount): label on its own line */
+.option.range-row {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: 1fr;
+}
+
+.range-pair {
+  display: grid;
+  grid-template-columns: auto 96px auto 96px;
+  justify-content: start;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.range-pair .number {
+  min-width: 0;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The spin buttons would cover the value in these narrow boxes */
+.range-pair input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.range-pair input[type="number"]::-webkit-inner-spin-button,
+.range-pair input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

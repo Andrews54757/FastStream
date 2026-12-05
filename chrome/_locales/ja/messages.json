@@ -1222,5 +1222,41 @@
     },
     "options_video_other_header": {
         "message": "その他"
+    },
+    "options_youtubelike_header": {
+        "message": "YouTube 風"
+    },
+    "options_youtubelike_body": {
+        "message": "YouTube 風のプレーヤー操作: ボタンが少なくなり、3 つの点でこれらの設定が開き、歯車で解像度を選び、音量は 100% で止まります。以下の設定はこれを有効にしている間のみ適用されます。"
+    },
+    "options_youtubelike_enable": {
+        "message": "YouTube 風プレーヤーを有効にする"
+    },
+    "options_youtubelike_codec": {
+        "message": "ビデオコーデックの優先設定"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "すべて (詳細)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "ダウンロード量: サイズ"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "ダウンロード量: 長さ (秒、0 = 無制限)"
+    },
+    "options_youtubelike_min": {
+        "message": "最小"
+    },
+    "options_youtubelike_max": {
+        "message": "最大"
     }
 }

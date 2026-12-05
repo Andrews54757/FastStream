@@ -94,7 +94,8 @@ export class StatusManager {
       element.style.display = '';
       element.textContent = toDisplay.message;
       element.title = toDisplay.message;
-      element.className = `status_message ${toDisplay.type}`;
+      element.className = `status_message ${toDisplay.type}` +
+        (toDisplay.key === StatusTypes.CHAPTER ? ' status_chapter' : '');
     });
 
     if (displayCount > 1) {
