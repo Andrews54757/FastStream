@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "三击操作"
     },
+    "options_general_clickdelay": {
+        "message": "点击操作延迟（毫秒，0 = 立即）"
+    },
     "options_general_clickaction_nothing": {
         "message": "不执行任何操作"
     },
@@ -1198,5 +1201,62 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "设置"
+    },
+    "options_setup_body": {
+        "message": "要使用用户脚本，请启用一项可选权限："
+    },
+    "options_setup_step1": {
+        "message": "打开 about:addons 并选择此扩展。"
+    },
+    "options_setup_step2": {
+        "message": "打开“权限”选项卡。"
+    },
+    "options_setup_step3": {
+        "message": "在“可选”下，开启“允许未经验证的第三方脚本访问您的数据”。"
+    },
+    "options_video_color_header": {
+        "message": "颜色"
+    },
+    "options_video_other_header": {
+        "message": "其他"
+    },
+    "options_youtubelike_header": {
+        "message": "类 YouTube"
+    },
+    "options_youtubelike_body": {
+        "message": "YouTube 风格的播放器控件：按钮更少，三个点打开这些选项，齿轮用于选择分辨率，音量最高为 100%。下方所有设置仅在启用后生效。"
+    },
+    "options_youtubelike_enable": {
+        "message": "启用类 YouTube 播放器"
+    },
+    "options_youtubelike_codec": {
+        "message": "视频编解码器偏好"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "全部（详细）"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "下载量：大小"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "下载量：时长（秒，0 = 不限）"
+    },
+    "options_youtubelike_min": {
+        "message": "最小"
+    },
+    "options_youtubelike_max": {
+        "message": "最大"
     }
 }

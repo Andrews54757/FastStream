@@ -4,6 +4,10 @@ import {EnvUtils} from '../utils/EnvUtils.mjs';
 import {Utils} from '../utils/Utils.mjs';
 import {DOMElements} from './DOMElements.mjs';
 
+// Tools shown on the right in YouTube-like mode, in order. Everything else that is not
+// on the left stays in the extra popup, which YouTube-like mode never opens.
+const YOUTUBE_LIKE_RIGHT_TOOLS = ['more', 'subtitles', 'languages', 'playrate', 'quality', 'pip', 'fullscreen'];
+
 export class ToolManager {
   constructor(client, interfaceController) {
     this.interfaceController = interfaceController;
@@ -87,6 +91,47 @@ export class ToolManager {
     });
   }
 
+  isYoutubeLike() {
+    return !!this.client.options.youtubeLike;
+  }
+
+  /**
+   * Enables or disables YouTube-like mode: fixed tool layout, no reordering.
+   * @param {boolean} enabled
+   */
+  setYoutubeLike(enabled) {
+    const disabled = enabled || EnvUtils.isMobile();
+    this.sortableRight?.option('disabled', disabled);
+    this.sortableLeft?.option('disabled', disabled);
+    this.sortableExtra?.option('disabled', disabled);
+    if (enabled) {
+      this.stopReorderUI();
+    }
+    if (this.client.options.toolSettings) {
+      this.updateToolVisibility();
+    }
+  }
+
+  /**
+   * The saved layout with the YouTube-like overrides applied. The saved layout itself is untouched.
+   * @param {Object} saved - The user's saved tool settings.
+   * @return {Object}
+   */
+  getYoutubeLikeToolSettings(saved) {
+    const result = {};
+    for (const [tool, setting] of Object.entries(saved)) {
+      const rightIndex = YOUTUBE_LIKE_RIGHT_TOOLS.indexOf(tool);
+      if (rightIndex >= 0) {
+        result[tool] = {location: 'right', priority: (rightIndex + 1) * 100};
+      } else if (setting.location === 'left') {
+        result[tool] = setting;
+      } else {
+        result[tool] = {location: 'extra', priority: setting.priority};
+      }
+    }
+    return result;
+  }
+
   canHideControls() {
     return !this.specialReorderModeEnabled && !this.userIsReordering;
   }
@@ -143,7 +188,9 @@ export class ToolManager {
       DOMElements.audioConfigBtn.classList.remove('hidden');
     }
 
-    const toolSettings = this.client.options.toolSettings;
+    const toolSettings = this.isYoutubeLike() ?
+      this.getYoutubeLikeToolSettings(this.client.options.toolSettings) :
+      this.client.options.toolSettings;
     const toolElements = {
       playpause: DOMElements.playPauseButton,
       volume: DOMElements.volumeBlock,
@@ -214,6 +261,13 @@ export class ToolManager {
   }
 
   checkMoreTool() {
+    if (this.isYoutubeLike()) {
+      // The more button always opens the options here, so it must stay visible
+      DOMElements.moreButton.classList.remove('hidden');
+      DOMElements.extraTools.classList.remove('visible');
+      return;
+    }
+
     if (Array.from(DOMElements.extraTools.children).some((el) => {
       return !el.classList.contains('hidden');
     })) {
@@ -240,6 +294,10 @@ export class ToolManager {
   }
 
   checkToolsAndSave() {
+    if (this.isYoutubeLike()) {
+      return; // never overwrite the saved layout with the YouTube-like one
+    }
+
     this.checkMoreTool();
 
     Array.from(DOMElements.leftToolsContainer.children).forEach((el, i) => {
@@ -264,7 +322,7 @@ export class ToolManager {
   }
 
   startReorderUI() {
-    if (this.specialReorderModeEnabled) return;
+    if (this.specialReorderModeEnabled || this.isYoutubeLike()) return;
     this.interfaceController.closeAllMenus();
     this.specialReorderModeEnabled = true;
     DOMElements.rightToolsContainer.classList.add('reordering');

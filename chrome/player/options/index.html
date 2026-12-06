@@ -45,8 +45,33 @@
         <button id="feedback-no" data-i18n="options_feedback_no"></button>
     </div>
 
+    <div class="options-shell">
+    <nav id="sidenav" class="side-nav">
+        <button class="nav-item" data-section="setupsection" data-i18n="options_setup_header"></button>
+        <button class="nav-item" data-section="section-video" data-i18n="options_video_header"></button>
+        <button class="nav-item" data-section="section-general" data-i18n="options_general_header"></button>
+        <button class="nav-item" data-section="section-youtubelike" data-i18n="options_youtubelike_header"></button>
+        <button class="nav-item" data-section="section-keybinds" data-i18n="options_keybinds_header"></button>
+        <button class="nav-item" data-section="section-autourl" data-i18n="options_autourl_header"></button>
+        <button class="nav-item" data-section="section-pattern" data-i18n="options_pattern_header"></button>
+        <button class="nav-item" data-section="section-export" data-i18n="options_export_header"></button>
+        <button class="nav-item" data-section="section-help" data-i18n="options_help_header"></button>
+    </nav>
+
     <main class="options-layout">
-        <section class="options-section" data-search-section="video">
+        <section class="options-section" id="setupsection">
+            <div class="section-heading">
+                <h1 data-i18n="options_setup_header"></h1>
+            </div>
+            <p data-i18n="options_setup_body"></p>
+            <ul>
+                <li data-i18n="options_setup_step1"></li>
+                <li data-i18n="options_setup_step2"></li>
+                <li data-i18n="options_setup_step3"></li>
+            </ul>
+        </section>
+
+        <section class="options-section" id="section-video" data-search-section="video">
             <div class="section-heading">
                 <h1 data-i18n="options_video_header"></h1>
                 <span class="section-count" aria-live="polite"></span>
@@ -59,21 +84,8 @@
                 <option value="0">
             </datalist>
 
+            <h2 class="subsection-heading" data-i18n="options_video_color_header"></h2>
             <div class="options-with-range-table">
-                <div class="video-option search-target-remove" data-option="videoZoom">
-                    <div class="label search-target-text" data-i18n="options_video_zoom"></div>
-                    <input class="number" type="text" data-i18n-label="options_video_zoom"></input>
-                    <input class="range" type="range" min="0" max="200" value="1" step="1" list="snap-hundred"
-                        data-i18n-label="options_video_zoom"></input>
-                </div>
-
-                <div class="video-option search-target-remove" data-option="videoDelay" data-unit="ms" data-multiplier="1" data-nolimits="true">
-                    <div class="label search-target-text" data-i18n="options_video_delay"></div>
-                    <input class="number" type="text" data-i18n-label="options_video_delay"></input>
-                    <input class="range" type="range" min="-1000" max="1000" value="0" step="1" list="snap-zero"
-                        data-i18n-label="options_video_delay"></input>
-                </div>
-
                 <div class="video-option search-target-remove" data-option="videoBrightness">
                     <div class="label search-target-text" data-i18n="options_video_brightness"></div>
                     <input class="number" type="text" data-i18n-label="options_video_brightness"></input>
@@ -127,11 +139,6 @@
                 </div>
 
                 <div class="option search-target-remove grid2" style="margin-top: 5px">
-                    <div class="label search-target-text" data-i18n="options_video_aspect_ratio" style="margin-left: 0px"></div>
-                    <div class="select" id="videoAspectRatio" data-i18n-label="options_video_aspect_ratio"></div>
-                </div>
-
-                <div class="option search-target-remove grid2" style="margin-top: 5px">
                     <div class="label search-target-text" data-i18n="options_video_daltonizer_type" style="margin-left: 0px"></div>
                     <div class="select" id="daltonizerType" data-i18n-label="options_video_daltonizer_type"></div>
                 </div>
@@ -143,9 +150,31 @@
                         data-i18n-label="options_video_daltonizer_strength"></input>
                 </div>
             </div>
+            <h2 class="subsection-heading" data-i18n="options_video_other_header"></h2>
+            <div class="options-with-range-table">
+                <div class="video-option search-target-remove" data-option="videoZoom">
+                    <div class="label search-target-text" data-i18n="options_video_zoom"></div>
+                    <input class="number" type="text" data-i18n-label="options_video_zoom"></input>
+                    <input class="range" type="range" min="0" max="200" value="1" step="1" list="snap-hundred"
+                        data-i18n-label="options_video_zoom"></input>
+                </div>
+
+                <div class="video-option search-target-remove" data-option="videoDelay" data-unit="ms" data-multiplier="1" data-nolimits="true">
+                    <div class="label search-target-text" data-i18n="options_video_delay"></div>
+                    <input class="number" type="text" data-i18n-label="options_video_delay"></input>
+                    <input class="range" type="range" min="-1000" max="1000" value="0" step="1" list="snap-zero"
+                        data-i18n-label="options_video_delay"></input>
+                </div>
+
+                <div class="option search-target-remove grid2" style="margin-top: 5px">
+                    <div class="label search-target-text" data-i18n="options_video_aspect_ratio" style="margin-left: 0px"></div>
+                    <div class="select" id="videoAspectRatio" data-i18n-label="options_video_aspect_ratio"></div>
+                </div>
+
+            </div>
         </section>
 
-        <section class="options-section" data-search-section="general">
+        <section class="options-section" id="section-general" data-search-section="general">
             <div class="section-heading">
                 <h1 data-i18n="options_general_header"></h1>
                 <span class="section-count" aria-live="polite"></span>
@@ -295,6 +324,15 @@
                 <div class="search-target-remove">
                     <br>
                     <div class="option grid2">
+                        <div class="label search-target-text" data-i18n="options_general_clickdelay"></div>
+                        <input class="number" type="number" id="clickdelay" min="0" step="50"
+                            data-i18n-label="options_general_clickdelay"></input>
+                    </div>
+                </div>
+
+                <div class="search-target-remove">
+                    <br>
+                    <div class="option grid2">
                         <div class="label search-target-text" data-i18n="options_general_seekstep"></div>
                         <input class="number" type="number" id="seekstepsize" step="1"
                             data-i18n-label="options_general_seekstep"></input>
@@ -348,7 +386,56 @@
 
 
 
-        <section class="options-section" data-search-section="keybinds">
+        <section class="options-section" id="section-youtubelike" data-search-section="youtubelike">
+            <div class="section-heading">
+                <h1 data-i18n="options_youtubelike_header"></h1>
+                <span class="section-count" aria-live="polite"></span>
+            </div>
+            <p data-i18n="options_youtubelike_body"></p>
+
+            <div class="search-target-remove">
+                <div class="option grid1">
+                    <input type="checkbox" id="youtubelike" data-i18n-label="options_youtubelike_enable">
+                    <div class="label search-target-text" data-i18n="options_youtubelike_enable"></div>
+                </div>
+            </div>
+
+            <div class="search-target-remove">
+                <br>
+                <div class="option grid2">
+                    <div class="label search-target-text" data-i18n="options_youtubelike_codec"></div>
+                    <div class="select" id="videocodec" data-i18n-label="options_youtubelike_codec"></div>
+                </div>
+            </div>
+
+            <div class="search-target-remove">
+                <br>
+                <div class="option range-row">
+                    <div class="label search-target-text" data-i18n="options_youtubelike_downloadsize"></div>
+                    <div class="range-pair">
+                        <span data-i18n="options_youtubelike_min"></span>
+                        <input class="number" type="text" id="ytminsize" data-i18n-label="options_youtubelike_min"></input>
+                        <span data-i18n="options_youtubelike_max"></span>
+                        <input class="number" type="text" id="ytmaxsize" data-i18n-label="options_youtubelike_max"></input>
+                    </div>
+                </div>
+            </div>
+
+            <div class="search-target-remove">
+                <br>
+                <div class="option range-row">
+                    <div class="label search-target-text" data-i18n="options_youtubelike_downloadduration"></div>
+                    <div class="range-pair">
+                        <span data-i18n="options_youtubelike_min"></span>
+                        <input class="number" type="number" min="0" step="1" id="ytminduration" data-i18n-label="options_youtubelike_min"></input>
+                        <span data-i18n="options_youtubelike_max"></span>
+                        <input class="number" type="number" min="0" step="1" id="ytmaxduration" data-i18n-label="options_youtubelike_max"></input>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="options-section" id="section-keybinds" data-search-section="keybinds">
             <div class="section-heading">
                 <h1 data-i18n="options_keybinds_header"></h1>
                 <span class="section-count" aria-live="polite"></span>
@@ -361,7 +448,7 @@
             <div id="keybindslist"></div>
         </section>
 
-        <section class="options-section">
+        <section class="options-section" id="section-autourl">
             <div class="section-heading">
                 <h1 data-i18n="options_autourl_header"></h1>
             </div>
@@ -371,7 +458,7 @@
             <textarea id="autoEnableURLs" data-i18n-label="options_autourl_body"></textarea>
         </section>
 
-        <section class="options-section">
+        <section class="options-section" id="section-pattern">
             <div class="section-heading">
                 <h1 data-i18n="options_pattern_header"></h1>
             </div>
@@ -382,7 +469,7 @@
             <textarea id="customSourcePatterns" data-i18n-label="options_pattern_body"></textarea>
         </section>
 
-        <section class="options-section">
+        <section class="options-section" id="section-export">
             <div class="section-heading">
                 <h1 data-i18n="options_export_header"></h1>
             </div>
@@ -391,7 +478,7 @@
             <button id="export" data-i18n="options_export"></button>
         </section>
 
-        <section class="options-section">
+        <section class="options-section" id="section-help">
             <div class="section-heading">
                 <h1 data-i18n="options_help_header"></h1>
             </div>
@@ -406,6 +493,7 @@
                 target="_blank" data-i18n="options_help_feedback"></a>
         </section>
     </main>
+    </div>
 
     <script src='../i18n.mjs' charset="UTF-8" type="module"></script>
     <script src='options.mjs' type="module"></script>

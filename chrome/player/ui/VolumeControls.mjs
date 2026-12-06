@@ -5,7 +5,12 @@ import {Utils} from '../utils/Utils.mjs';
 import {WebUtils} from '../utils/WebUtils.mjs';
 import {DOMElements} from './DOMElements.mjs';
 
-const MAX_VOLUME = EnvUtils.isWebAudioSupported() ? 3 : 1;
+const BOOSTED_MAX_VOLUME = EnvUtils.isWebAudioSupported() ? 3 : 1;
+
+// YouTube-like mode caps the volume at 100%
+function getMaxVolume() {
+  return document.body.classList.contains('youtube-like') ? 1 : BOOSTED_MAX_VOLUME;
+}
 
 if (!EnvUtils.isWebAudioSupported()) {
   DOMElements.volumeUnity.style.display = 'none';
@@ -45,7 +50,7 @@ export class VolumeControls extends EventEmitter {
       if (!EnvUtils.isMacOS()) {
         delta = -delta;
       }
-      this.setVolume(Math.max(0, Math.min(3, this.client.volume + Utils.clamp(delta, -1, 1) * 0.01)));
+      this.setVolume(Math.max(0, Math.min(getMaxVolume(), this.client.volume + Utils.clamp(delta, -1, 1) * 0.01)));
       e.preventDefault();
       e.stopPropagation();
     });
@@ -58,8 +63,8 @@ export class VolumeControls extends EventEmitter {
       volume = 0;
     }
 
-    if (volume > MAX_VOLUME) {
-      volume = MAX_VOLUME;
+    if (volume > getMaxVolume()) {
+      volume = getMaxVolume();
     }
 
     if (volume === 0 && this.volume !== 0) {
@@ -78,6 +83,17 @@ export class VolumeControls extends EventEmitter {
     this.emit('volume', volume);
   }
 
+  /**
+   * Re-applies the volume range after YouTube-like mode was switched.
+   */
+  limitToMaxVolume() {
+    if (this.volume > getMaxVolume()) {
+      this.setVolume(getMaxVolume(), true);
+    } else {
+      this.updateVolumeBar(this.volume);
+    }
+  }
+
   muteToggle() {
     if (0 !== this.volume && !this.muted) {
       this.setVolume(0);
@@ -91,12 +107,13 @@ export class VolumeControls extends EventEmitter {
       const totalWidth = DOMElements.volumeControlBar.clientWidth;
 
       if (totalWidth) {
-        const newVolume = volumeBarX / totalWidth * MAX_VOLUME;
+        const maxVolume = getMaxVolume();
+        const newVolume = volumeBarX / totalWidth * maxVolume;
 
         if (newVolume < 0.025) {
           this.setVolume(0);
-        } else if (newVolume > 2.975) {
-          this.setVolume(3);
+        } else if (newVolume > maxVolume - 0.025) {
+          this.setVolume(maxVolume);
         } else if (newVolume > 0.975 && newVolume < 1.025) {
           this.setVolume(1);
         } else {
@@ -141,7 +158,7 @@ export class VolumeControls extends EventEmitter {
       muteButtonTag.classList.remove('muted');
     }
 
-    currentVolumeTag.style.width = (volume * 100) / MAX_VOLUME + '%';
+    currentVolumeTag.style.width = (volume * 100) / getMaxVolume() + '%';
     DOMElements.currentVolumeText.textContent = Math.round(volume * 100) + '%';
 
     DOMElements.volumeBanner.textContent = Math.round(volume * 100) + '%';

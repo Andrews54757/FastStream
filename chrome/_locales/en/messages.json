@@ -989,6 +989,9 @@
     "options_general_tplclickaction": {
         "message": "Triple click action"
     },
+    "options_general_clickdelay": {
+        "message": "Click action delay (ms, 0 = instant)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Do nothing"
     },
@@ -1198,5 +1201,62 @@
     },
     "ytslowdown_ok": {
         "message": "OK"
+    },
+    "options_setup_header": {
+        "message": "Setup"
+    },
+    "options_setup_body": {
+        "message": "To use userscripts, enable an optional permission:"
+    },
+    "options_setup_step1": {
+        "message": "Open about:addons and select this extension."
+    },
+    "options_setup_step2": {
+        "message": "Open the Permissions tab."
+    },
+    "options_setup_step3": {
+        "message": "Under Optional, turn on \"Allow unverified third-party scripts to access your data\"."
+    },
+    "options_video_color_header": {
+        "message": "Color"
+    },
+    "options_video_other_header": {
+        "message": "Other"
+    },
+    "options_youtubelike_header": {
+        "message": "YouTube-like"
+    },
+    "options_youtubelike_body": {
+        "message": "YouTube-style player controls: fewer buttons, the three dots open these options, the gear picks the resolution, and the volume stops at 100%. Everything below only applies while this is enabled."
+    },
+    "options_youtubelike_enable": {
+        "message": "Enable YouTube-like player"
+    },
+    "options_youtubelike_codec": {
+        "message": "Video codec preference"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "All (detailed)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Download amount: size"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Download amount: duration (seconds, 0 = no limit)"
+    },
+    "options_youtubelike_min": {
+        "message": "Min"
+    },
+    "options_youtubelike_max": {
+        "message": "Max"
     }
 }

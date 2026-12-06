@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "三擊動作"
     },
+    "options_general_clickdelay": {
+        "message": "點擊動作延遲（毫秒，0 = 立即）"
+    },
     "options_general_clickaction_nothing": {
         "message": "不執行任何動作"
     },
@@ -1198,5 +1201,62 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "設定"
+    },
+    "options_setup_body": {
+        "message": "若要使用使用者腳本，請啟用一項選用權限："
+    },
+    "options_setup_step1": {
+        "message": "開啟 about:addons 並選擇此擴充功能。"
+    },
+    "options_setup_step2": {
+        "message": "開啟「權限」分頁。"
+    },
+    "options_setup_step3": {
+        "message": "在「選用」下，開啟「允許未經驗證的第三方腳本存取您的資料」。"
+    },
+    "options_video_color_header": {
+        "message": "顏色"
+    },
+    "options_video_other_header": {
+        "message": "其他"
+    },
+    "options_youtubelike_header": {
+        "message": "類 YouTube"
+    },
+    "options_youtubelike_body": {
+        "message": "YouTube 風格的播放器控制項：按鈕更少，三個點開啟這些選項，齒輪用於選擇解析度，音量最高為 100%。下方所有設定僅在啟用後生效。"
+    },
+    "options_youtubelike_enable": {
+        "message": "啟用類 YouTube 播放器"
+    },
+    "options_youtubelike_codec": {
+        "message": "影片編解碼器偏好"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "全部（詳細）"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "下載量：大小"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "下載量：長度（秒，0 = 不限）"
+    },
+    "options_youtubelike_min": {
+        "message": "最小"
+    },
+    "options_youtubelike_max": {
+        "message": "最大"
     }
 }

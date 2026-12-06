@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Dreifach-Klick Aktion"
     },
+    "options_general_clickdelay": {
+        "message": "Klick-Aktion Verzögerung (ms, 0 = sofort)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Nichts tun"
     },
@@ -1198,5 +1201,62 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Einrichtung"
+    },
+    "options_setup_body": {
+        "message": "Um Userscripts zu nutzen, aktiviere eine optionale Berechtigung:"
+    },
+    "options_setup_step1": {
+        "message": "Öffne about:addons und wähle diese Erweiterung."
+    },
+    "options_setup_step2": {
+        "message": "Öffne den Tab „Berechtigungen“."
+    },
+    "options_setup_step3": {
+        "message": "Aktiviere unter „Optional“: „Nicht verifizierten Skripten von Drittanbietern den Zugriff auf Ihre Daten erlauben“."
+    },
+    "options_video_color_header": {
+        "message": "Farbe"
+    },
+    "options_video_other_header": {
+        "message": "Sonstiges"
+    },
+    "options_youtubelike_header": {
+        "message": "YouTube-ähnlich"
+    },
+    "options_youtubelike_body": {
+        "message": "Bedienelemente im YouTube-Stil: weniger Schaltflächen, die drei Punkte öffnen diese Einstellungen, das Zahnrad wählt die Auflösung und die Lautstärke endet bei 100 %. Alles unten gilt nur, solange dies aktiviert ist."
+    },
+    "options_youtubelike_enable": {
+        "message": "YouTube-ähnlichen Player aktivieren"
+    },
+    "options_youtubelike_codec": {
+        "message": "Video-Codec Präferenz"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Alle (detailliert)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "Download-Menge: Größe"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "Download-Menge: Dauer (Sekunden, 0 = unbegrenzt)"
+    },
+    "options_youtubelike_min": {
+        "message": "Min"
+    },
+    "options_youtubelike_max": {
+        "message": "Max"
     }
 }

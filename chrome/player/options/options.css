@@ -612,3 +612,111 @@ input[type="checkbox"]:focus-visible {
   gap: var(--space-2) var(--space-3);
   align-items: center;
 }
+
+/* Sidebar navigation */
+.options-shell {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.side-nav {
+  position: sticky;
+  top: var(--space-2);
+  flex: 0 0 112px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: var(--space-4);
+}
+
+.side-nav .nav-item {
+  text-align: left;
+  width: 100%;
+  padding: 6px var(--space-2);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  border: none;
+  border-left: 3px solid transparent;
+  border-radius: var(--radius-1);
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.side-nav .nav-item:hover {
+  background: var(--color-bg-muted);
+}
+
+.side-nav .nav-item.active {
+  background: var(--color-bg-muted);
+  border-left-color: var(--color-primary);
+  font-weight: 600;
+}
+
+.side-nav .nav-item[hidden] {
+  display: none;
+}
+
+.options-layout {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+}
+
+/* Inactive sections stay laid out (so search can measure them) but are hidden and out of flow */
+.options-section.nav-inactive {
+  position: absolute;
+  width: 100%;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+body.search-active .options-section.nav-inactive {
+  position: static;
+  height: auto;
+  overflow: visible;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.subsection-heading {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: 1.15em;
+}
+
+/* Min / max input pairs (YouTube-like download amount): label on its own line */
+.option.range-row {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: 1fr;
+}
+
+.range-pair {
+  display: grid;
+  grid-template-columns: auto 96px auto 96px;
+  justify-content: start;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.range-pair .number {
+  min-width: 0;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The spin buttons would cover the value in these narrow boxes */
+.range-pair input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.range-pair input[type="number"]::-webkit-inner-spin-button,
+.range-pair input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

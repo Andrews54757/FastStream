@@ -986,6 +986,9 @@
     "options_general_tplclickaction": {
         "message": "Üçlü tıklama eylemi"
     },
+    "options_general_clickdelay": {
+        "message": "Tıklama eylemi gecikmesi (ms, 0 = anında)"
+    },
     "options_general_clickaction_nothing": {
         "message": "Hiçbir şey yapma"
     },
@@ -1198,5 +1201,62 @@
     },
     "options_video_aspect_ratio": {
         "message": "Aspect Ratio"
+    },
+    "options_setup_header": {
+        "message": "Kurulum"
+    },
+    "options_setup_body": {
+        "message": "Userscript kullanmak için isteğe bağlı bir izni aç:"
+    },
+    "options_setup_step1": {
+        "message": "about:addons sayfasını aç ve bu eklentiyi seç."
+    },
+    "options_setup_step2": {
+        "message": "Permissions (İzinler) sekmesine gir."
+    },
+    "options_setup_step3": {
+        "message": "Optional altında \"Doğrulanmamış üçüncü taraf betiklerinin verilerinize erişmesine izin ver\" seçeneğini aç."
+    },
+    "options_video_color_header": {
+        "message": "Renk"
+    },
+    "options_video_other_header": {
+        "message": "Diğer"
+    },
+    "options_youtubelike_header": {
+        "message": "YouTube benzeri"
+    },
+    "options_youtubelike_body": {
+        "message": "YouTube tarzı oynatıcı kontrolleri: daha az düğme, üç nokta bu ayarları açar, dişli çözünürlüğü seçtirir ve ses en fazla %100 olur. Aşağıdaki her şey yalnızca bu açıkken geçerlidir."
+    },
+    "options_youtubelike_enable": {
+        "message": "YouTube benzeri oynatıcıyı etkinleştir"
+    },
+    "options_youtubelike_codec": {
+        "message": "Video codec tercihi"
+    },
+    "options_youtubelike_codec_all": {
+        "message": "Hepsi (ayrıntılı)"
+    },
+    "options_youtubelike_codec_av1": {
+        "message": "AV1"
+    },
+    "options_youtubelike_codec_h264": {
+        "message": "H264"
+    },
+    "options_youtubelike_codec_webm": {
+        "message": "WebM"
+    },
+    "options_youtubelike_downloadsize": {
+        "message": "İndirme miktarı: boyut"
+    },
+    "options_youtubelike_downloadduration": {
+        "message": "İndirme miktarı: süre (saniye, 0 = sınırsız)"
+    },
+    "options_youtubelike_min": {
+        "message": "En az"
+    },
+    "options_youtubelike_max": {
+        "message": "En çok"
     }
 }
