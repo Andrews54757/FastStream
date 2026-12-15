@@ -3,160 +3,160 @@
         "message": "FastStream Video Player"
     },
     "extension_description": {
-        "message": "バッファリングなしでストリーム。インターネット上の悪質なビデオプレーヤーを修正します。"
+        "message": "バッファリングなしでストリーミング再生。Web上の使いにくい動画プレーヤーを改善します。"
     },
     "extension_toggle_label": {
-        "message": "FastStream に切り替える"
+        "message": "FastStreamのオン/オフを切り替え"
     },
     "welcome_page_title": {
-        "message": "FastStream へようこそ"
+        "message": "FastStreamへようこそ"
     },
     "welcome_page_usage_header": {
-        "message": "使用方法"
+        "message": "使い方"
     },
     "welcome_page_usage_content0": {
-        "message": "FastStream の使用方法は 4 つあります"
+        "message": "FastStreamには4つの使い方があります。"
     },
     "welcome_page_usage_content1": {
-        "message": "動画のある Web サイトを開いてアイコンをクリックで FastStream を ON にする事ができます。動画を再生するとクライアントは自動的に FastStream に置き換わります。"
+        "message": "動画のあるWebサイトを開いて拡張機能のアイコンをクリックし、FastStreamをオンにします。動画を再生すると、元のプレーヤーが自動的にFastStreamに置き換わります。"
     },
     "welcome_page_usage_content2": {
-        "message": "新しいタブを開いて拡張機能のアイコンをクリックでプレーヤーを開く事ができます。"
+        "message": "新しいタブを開き、拡張機能のアイコンをクリックするとプレーヤー画面が開きます。"
     },
     "welcome_page_usage_content3": {
-        "message": "オプションを有効化している場合に、mp4/mpd/m3u8 の URL にアクセスする事でプレーヤーが再生をします。"
+        "message": "オプションを有効にしている場合、mp4/mpd/m3u8のURLを開くとプレーヤーで再生されます。"
     },
     "welcome_page_usage_content4": {
-        "message": "新しいタブでプレーヤーを開いておく事で、他の場所を参照してソースを取得します。"
+        "message": "新しいタブでプレーヤーを開いたままにしておくと、他のページを閲覧している間に動画ソースが自動的に収集されます。"
     },
     "welcome_page_usage_end": {
-        "message": "FastStream をインストールしていただき感謝します! 問題やご提案がありましたらお知らせください。"
+        "message": "FastStreamをインストールしていただきありがとうございます！問題やご提案がありましたら、ぜひお知らせください。"
     },
     "welcome_page_keybinds_header": {
-        "message": "デフォルトのキーボードコントロール"
+        "message": "デフォルトのキーボード操作"
     },
     "welcome_page_keybinds_content0": {
-        "message": "これらのキーバインドは拡張機能の設定で変更できます"
+        "message": "これらのキー割り当ては拡張機能の設定で変更できます。"
     },
     "welcome_page_keybinds_content1": {
-        "message": "矢印キー - 前後の 1 秒間隔のシーク"
+        "message": "矢印キー - 1秒進む/戻る"
     },
     "welcome_page_keybinds_content2": {
-        "message": "キー - 前後の 10 秒間隔のシーク"
+        "message": "キー - 10秒進む/戻る"
     },
     "welcome_page_keybinds_content3": {
-        "message": "キー - シークを戻す"
+        "message": "キー - シークを元に戻す"
     },
     "welcome_page_keybinds_content4": {
-        "message": "矢印キー - 10% の音量を上下"
+        "message": "矢印キー - 音量を10%上げる/下げる"
     },
     "welcome_page_keybinds_content5": {
-        "message": "- フルスクリーン"
+        "message": "- フルスクリーン切り替え"
     },
     "welcome_page_keybinds_content6": {
-        "message": "- 同時リクエストの増減"
+        "message": "- 同時リクエスト数を増減"
     },
     "welcome_page_keybinds_content7": {
-        "message": "- 強制再試行キー - これを使用する事で失敗をしたダウンロードを再試行します"
+        "message": "- 強制再試行キー - 失敗したダウンロードを再試行します"
     },
     "welcome_page_keybinds_content8": {
-        "message": "- 該当時にイントロ/アウトロをスキップ"
+        "message": "- イントロ/アウトロをスキップ（該当する場合）"
     },
     "welcome_page_keybinds_content9": {
         "message": "- プレーヤーを表示/非表示"
     },
     "perms_page_title": {
-        "message": "FastStream の権限"
+        "message": "FastStreamの権限"
     },
     "perms_page_about_header": {
-        "message": "FastStream に必要な権限について"
+        "message": "FastStreamに必要な権限について"
     },
     "perms_page_about_content0": {
-        "message": "拡張機能を動作させるには特定の権限を許可する必要があります。これらの権限は基本的な機能のみで使用されます。"
+        "message": "拡張機能を動作させるには、いくつかの権限が必要になります。これらの権限は基本機能にのみ使用されます。"
     },
     "perms_page_about_content1": {
-        "message": "FastStream はユーザーからデータの収集、追跡、サーバーにデータの送信は一切しません。データを送信するサーバーもありません。"
+        "message": "FastStreamがユーザーのデータを収集することはありません。行動を追跡したり、サーバーへデータを送信したりすることも一切ありません。そもそも、データを送信するサーバー自体を持っていません。"
     },
     "perms_page_about_content2": {
-        "message": "信用ができませんか? FastStream のソースは次の場所で入手ができます。"
+        "message": "信用できませんか？FastStreamのソースコードはこちらで公開しています:"
     },
     "perms_page_about_content3": {
-        "message": "自分でコードを確認する事もできますし、指示に従って自分だけのカスタムビルドを手動でインストールする事もできます。"
+        "message": "自分でコードを確認したり、手順に従って自分だけのカスタムビルドを手動でインストールしたりできます。"
     },
     "perms_page_breakdown_header": {
         "message": "権限の内訳"
     },
     "perms_page_breakdown_content0": {
-        "message": "FastStream が必要とする権限とその理由を説明します。"
+        "message": "FastStreamが必要とする権限とその理由を説明します。"
     },
     "perms_page_breakdown_content1": {
-        "message": "注: リンクされた例では古いバージョンのコードが参照されている場合がありますが、要点は全体的に同じであるはずです。リストはすべてを網羅している訳ではなく、項目の重要度の順で並べられています。"
+        "message": "注: リンク先の実装例は古いバージョンのコードを参照している場合がありますが、大まかな内容は現在も同じです。なお、この一覧はすべてを網羅したはなく、重要度の高い順に並んでいます。"
     },
     "perms_page_breakdown_perm1h": {
-        "message": "すべての Web サイトにアクセスをして変更できる事"
+        "message": "すべてのWebサイトへのアクセスと変更"
     },
     "perms_page_breakdown_perm1d": {
-        "message": "FastStream はプレーヤーを Web サイトに直接挿入ができるようにするため、すべての Web サイトにアクセスできるようにする必要があります。次の目的でアクセスをした Web サイトにコンテンツスクリプトを挿入します:"
+        "message": "FastStreamがプレーヤーをWebサイトに直接埋め込めるようにするため、すべてのWebサイトへのアクセス権限が必要です。閲覧したWebサイトには、以下の目的でコンテンツスクリプトを挿入します:"
     },
     "perms_page_breakdown_perm1r1": {
-        "message": "プレーヤーの置き換え、表示されている最大の動画の要素を特定。"
+        "message": "プレーヤーに置き換える、表示されている最大の動画要素を特定するため。"
     },
     "perms_page_breakdown_perm1r2": {
-        "message": "プレーヤーがフレームに挿入されるときに全画面の権限を有効化。"
+        "message": "プレーヤーがフレーム内に埋め込まれる際、フルスクリーンの権限を有効にするため。"
     },
     "perms_page_breakdown_perm1r3": {
-        "message": "字幕の <track> 要素をページから削除。"
+        "message": "ページから字幕の <track> 要素を抽出するため。"
     },
     "perms_page_breakdown_perm2h": {
-        "message": "webRequest API にアクセス"
+        "message": "webRequest APIへのアクセス"
     },
     "perms_page_breakdown_perm2d": {
-        "message": "FastStream は動画ソースへの HTTP リクエストをインターセプトを可能にする必要があります:"
+        "message": "FastStreamは、以下の目的で動画ソースへのHTTPリクエストを捕捉する必要があります:"
     },
     "perms_page_breakdown_perm2r1": {
-        "message": "動画のソースを特定"
+        "message": "動画ソースを特定するため。"
     },
     "perms_page_breakdown_perm3h": {
-        "message": "declarativeNetRequest API へのアクセス"
+        "message": "declarativeNetRequest APIへのアクセス"
     },
     "perms_page_breakdown_perm3d": {
-        "message": "FastStream は選択されたリクエストの HTTP ヘッダーを変更できるようにする必要があります:"
+        "message": "FastStreamは、以下の目的で特定のリクエストのHTTPヘッダーを変更する必要があります:"
     },
     "perms_page_breakdown_perm3r1": {
-        "message": "動画ソースのヘッダーを上書き。"
+        "message": "動画ソースのヘッダーを上書きするため。"
     },
     "perms_page_breakdown_perm4h": {
-        "message": "ブラウザー上にデータを保存"
+        "message": "ブラウザへのデータ保存"
     },
     "perms_page_breakdown_perm4d": {
-        "message": "FastStream は、ユーザーの設定を記憶できるようにするためブラウザーにデータを保存可能にする必要があります。"
+        "message": "FastStreamが設定内容を記憶できるよう、ブラウザにデータを保存する必要があります。"
     },
     "perms_page_breakdown_perm4r1": {
-        "message": "拡張機能の一般オプション。"
+        "message": "拡張機能の一般設定。"
     },
     "perms_page_breakdown_perm5h": {
-        "message": "Tabs API にアクセス"
+        "message": "tabs APIへのアクセス"
     },
     "perms_page_breakdown_perm5d": {
-        "message": "FastStream は、各タブ上のプレーヤーとコンテンツスクリプト間でメッセージを送信可能にする必要があります。"
+        "message": "FastStreamは、各タブにあるプレーヤーとコンテンツスクリプト間でメッセージをやり取りする必要があります。"
     },
     "perms_page_breakdown_perm5r1": {
-        "message": "バックグラウンドスクリプトからプレーヤーにソースを送信"
+        "message": "バックグラウンドスクリプトからプレーヤーへのソース送信。"
     },
     "perms_page_breakdown_perm6h": {
         "message": "プロキシ（任意）"
     },
     "perms_page_breakdown_perm6d": {
-        "message": "Firefox VPN でのみ使用されます。Firefox はこれをブラウザーのプロキシ設定の制御として表示しますが、FastStream は設定を一切変更しません。動画に対する独自のリクエストを、ページ自身のリクエストと同じ経路で、VPN 経由で送信します。これがないと、動画を VPN のアドレスに紐付けるサイトは FastStream を拒否します。プレイヤーは初めて必要になったときにこれを要求します。"
+        "message": "Firefox VPNを使用する場合にのみ使われます。Firefox上ではブラウザのプロキシ設定の制御として表示されますが、FastStreamが設定を変更することはありません。ページ側のリクエストと同じように、FastStreamが動画を取得する際のリクエストもVPN経由で送信するために使用します。この権限がないと、動画をVPNのアドレスに紐付けているサイトではFastStreamが拒否されます。初めて必要になったときに、プレーヤーからこの権限の許可を求めます。"
     },
     "perms_page_granted": {
-        "message": "許可"
+        "message": "許可済み"
     },
     "perms_page_notgranted": {
-        "message": "許可がされていません、クリックで許可をします"
+        "message": "未許可（クリックして許可）"
     },
     "player_needs_interaction": {
-        "message": "ダウンロードの高速化を有効にするには、動画を再生してください"
+        "message": "クリックや操作を行うとダウンロードの高速化が有効になります"
     },
     "player_skipintro": {
         "message": "イントロをスキップ"
@@ -165,58 +165,58 @@
         "message": "アウトロをスキップ"
     },
     "player_nextvideoin": {
-        "message": "次のビデオ $1s 後"
+        "message": "$1秒後に次の動画を再生"
     },
     "player_hidecontrols": {
-        "message": "コントロールを隠す"
+        "message": "コントロールを非表示"
     },
     "player_loading": {
         "message": "読み込み中..."
     },
     "player_nosource_header": {
-        "message": "ソースは読み込まれていません!"
+        "message": "ソースが読み込まれていません"
     },
     "player_nosource_instruction1": {
-        "message": "動画ファイルをドラッグ&ドロップで再生できます。"
+        "message": "動画ファイルをドラッグ&ドロップすると再生できます。"
     },
     "player_nosource_instruction2p1": {
-        "message": "クリック"
+        "message": "他のタブで検出されたソースを読み込むには、"
     },
     "player_nosource_instruction2p2": {
-        "message": "他のタブから検出されたソースを読み込み。"
+        "message": "をクリックしてください。"
     },
     "player_play_label": {
-        "message": "ビデオを再生"
+        "message": "動画を再生"
     },
     "player_pause_label": {
-        "message": "ビデオを一時停止"
+        "message": "動画を一時停止"
     },
     "player_next_video_label": {
-        "message": "次のビデオ"
+        "message": "次の動画"
     },
     "player_previous_video_label": {
-        "message": "前のビデオ"
+        "message": "前の動画"
     },
     "player_volume_label": {
-        "message": "音量は $1% です。矢印キーで調整、ミュートを切り替えるにはエンターキーを使用します。"
+        "message": "音量は$1%です。矢印キーで調整し、Enterキーでミュートを切り替えます。"
     },
     "player_mute_label": {
-        "message": "オーディオを消音"
+        "message": "音声をミュート"
     },
     "player_timestamp_label": {
-        "message": "タイムスタンプ"
+        "message": "タイムスタンプ付きURLをコピー"
     },
     "player_sourcesbrowser_title": {
-        "message": "ソースの参照"
+        "message": "ソースブラウザ"
     },
     "player_sourcesbrowser_open_label": {
-        "message": "ソースの参照を開く"
+        "message": "ソースブラウザを開く"
     },
     "player_sourcesbrowser_close_label": {
-        "message": "ソースの参照を閉じる"
+        "message": "ソースブラウザを閉じる"
     },
     "player_audioconfig_title": {
-        "message": "オーディオの設定"
+        "message": "オーディオ設定"
     },
     "player_audioconfig_open_label": {
         "message": "オーディオ設定ウィンドウを開く"
@@ -225,22 +225,22 @@
         "message": "オーディオ設定ウィンドウを閉じる"
     },
     "player_opensubtitles_title": {
-        "message": "OpenSubtitles を検索"
+        "message": "OpenSubtitles検索"
     },
     "player_opensubtitles_close_label": {
-        "message": "OpenSubtitles 検索ウィンドウを閉じる"
+        "message": "OpenSubtitles検索ウィンドウを閉じる"
     },
     "player_opensubtitles_search_placeholder": {
-        "message": "タイトル、ファイル名などで検索..."
+        "message": "タイトルやファイル名などで検索..."
     },
     "player_opensubtitles_searchbtn": {
         "message": "検索"
     },
     "player_opensubtitles_seasonnum": {
-        "message": "シーズン #"
+        "message": "シーズン"
     },
     "player_opensubtitles_episodenum": {
-        "message": "エピソード #"
+        "message": "エピソード"
     },
     "player_opensubtitles_type_all": {
         "message": "すべて"
@@ -258,28 +258,28 @@
         "message": "年"
     },
     "player_opensubtitles_sortby": {
-        "message": "ソート順"
+        "message": "並び替え"
     },
     "player_opensubtitles_sortby_downloads": {
-        "message": "ダウンロード"
+        "message": "ダウンロード数"
     },
     "player_opensubtitles_sortby_date": {
-        "message": "アップロード日時"
+        "message": "アップロード日"
     },
     "player_opensubtitles_sortby_rating": {
         "message": "評価"
     },
     "player_opensubtitles_sortby_votes": {
-        "message": "投票"
+        "message": "投票数"
     },
     "player_opensubtitles_sort": {
-        "message": "ソート"
+        "message": "並び順"
     },
     "player_opensubtitles_sort_desc": {
-        "message": "下り順"
+        "message": "降順"
     },
     "player_opensubtitles_sort_asc": {
-        "message": "上り順"
+        "message": "昇順"
     },
     "player_opensubtitles_searching": {
         "message": "検索中..."
@@ -288,22 +288,22 @@
         "message": "エラー: $1"
     },
     "player_opensubtitles_disabled": {
-        "message": "適切なヘッダーを設定できません! この機能を使用するには拡張機能をインストールしてください!"
+        "message": "必要なヘッダーを設定できません！この機能を使用するには拡張機能をインストールしてください。"
     },
     "player_opensubtitles_error_down": {
-        "message": "OpenSubtitles はダウンしています!"
+        "message": "OpenSubtitlesがダウンしています！"
     },
     "player_opensubtitles_down_alert": {
-        "message": "OpenSubtitles のダウンロードに失敗しました! サーバーがダウンしているかもしれません!"
+        "message": "OpenSubtitlesからのダウンロードに失敗しました！サーバーがダウンしている可能性があります。"
     },
     "player_opensubtitles_noresults": {
-        "message": "結果が見つかりません!"
+        "message": "検索結果が見つかりませんでした"
     },
     "player_opensubtitles_quota": {
-        "message": "OpenSubtitles は字幕のダウンロードを制限します! ダウンロードの残り回数がありません! クォータは、 $1 でリセットされます。"
+        "message": "OpenSubtitlesには字幕のダウンロード数制限があり、残り回数がありません。制限はあと$1でリセットされます。"
     },
     "player_opensubtitles_askopen": {
-        "message": "OpenSubtitles の Web サイトを開いて字幕ファイルを手動でダウンロードしますか?"
+        "message": "OpenSubtitlesのWebサイトを開いて、字幕ファイルを手動でダウンロードしますか？"
     },
     "player_subtitlesmenu_open_label": {
         "message": "字幕メニューを開く"
@@ -315,7 +315,7 @@
         "message": "戻る"
     },
     "player_subtitlesmenu_settings": {
-        "message": "字幕の設定"
+        "message": "字幕設定"
     },
     "player_subtitlesmenu_testbtn": {
         "message": "字幕をテスト"
@@ -327,34 +327,34 @@
         "message": "ファイルをアップロード"
     },
     "player_subtitlesmenu_urlbtn": {
-        "message": "URL から"
+        "message": "URLから"
     },
     "player_subtitlesmenu_urlprompt": {
-        "message": "URL を入力"
+        "message": "URLを入力"
     },
     "player_subtitles_addtrack_downloading": {
         "message": "字幕トラックをダウンロード中..."
     },
     "player_subtitles_addtrack_success": {
-        "message": "字幕トラックを読み込みました!"
+        "message": "字幕トラックを読み込みました！"
     },
     "player_subtitles_addtrack_error": {
-        "message": "字幕トラックの読み込みに失敗しました!"
+        "message": "字幕トラックの読み込みに失敗しました！"
     },
     "player_subtitlesmenu_searchbtn": {
-        "message": "OpenSubtitles を検索"
+        "message": "OpenSubtitlesを検索"
     },
     "player_subtitlesmenu_clearbtn": {
         "message": "字幕をクリア"
     },
     "player_subtitlesmenu_settingsbtn": {
-        "message": "字幕の設定"
+        "message": "字幕設定"
     },
     "player_subtitlesmenu_resynctool_label": {
         "message": "再同期ツール"
     },
     "player_subtitlesmenu_resynctool_instructions": {
-        "message": "字幕をドラッグして再同期してください"
+        "message": "字幕をドラッグして再同期"
     },
     "player_subtitlesmenu_savetool_label": {
         "message": "字幕ファイルを保存"
@@ -363,31 +363,31 @@
         "message": "字幕トラックを削除"
     },
     "player_subtitlesmenu_shifttool_label": {
-        "message": "$1 の字幕をシフト"
+        "message": "字幕を$1秒ずらす"
     },
     "player_subtitlesmenu_shifttool_message": {
-        "message": "字幕を $1s シフト"
+        "message": "字幕を$1秒ずらしました"
     },
     "player_testsubtitle": {
-        "message": "これはテストの字幕です"
+        "message": "これはテスト字幕です"
     },
     "player_qualitymenu_label": {
-        "message": "動画の品質"
+        "message": "画質"
     },
     "player_languagemenu_label": {
-        "message": "言語の選択"
+        "message": "言語選択"
     },
     "player_languagemenu_video": {
-        "message": "ビデオ"
+        "message": "映像"
     },
     "player_languagemenu_audio": {
-        "message": "オーディオ"
+        "message": "音声"
     },
     "player_playbackrate_label": {
         "message": "再生速度"
     },
     "player_settings_title": {
-        "message": "FastStream の設定"
+        "message": "FastStream設定"
     },
     "player_settings_open_label": {
         "message": "設定ウィンドウを開く"
@@ -396,22 +396,22 @@
         "message": "設定ウィンドウを閉じる"
     },
     "player_savevideo_label": {
-        "message": "ALT を押しながらで動画の一部を保存します。SHIFT を押しながらでバッファーをダンプします。"
+        "message": "動画を保存。Altキーを押しながらで一部を保存、Shiftキーを押しながらでバッファをダンプします。"
     },
     "player_screenshot_label": {
         "message": "スクリーンショットを撮る"
     },
     "player_pip_label": {
-        "message": "ピクチャー イン ピクチャー (PiP)"
+        "message": "ピクチャーインピクチャー"
     },
     "player_fullscreen_label": {
-        "message": "フルスクリーン"
+        "message": "フルスクリーン切り替え"
     },
     "player_fullscreen_denied": {
-        "message": "フルスクリーンの許可が拒否されました!"
+        "message": "フルスクリーンの権限が拒否されました！"
     },
     "player_windowed_fullscreen_label": {
-        "message": "ウィンドウ化されたフルスクリーン"
+        "message": "ウィンドウ内フルスクリーン切り替え"
     },
     "player_skip_forward_label": {
         "message": "10秒進む"
@@ -441,97 +441,97 @@
         "message": "4倍速でGIFを録画中..."
     },
     "loop_menu_gif_end": {
-        "message": "GIFの録画が終了しました。現在保存中..."
+        "message": "GIFの録画が完了しました。保存中..."
     },
     "loop_menu_gif_abort": {
-        "message": "GIFの録画が中断されました!"
+        "message": "GIFの録画が中断されました！"
     },
     "loop_menu_gif_progress": {
         "message": "GIFを保存中 $1%"
     },
     "loop_menu_gif_finished": {
-        "message": "GIFの保存が完了しました!"
+        "message": "GIFの保存が完了しました！"
     },
     "player_download_paused": {
-        "message": "ダウンロードが一時停止されました"
+        "message": "ダウンロード一時停止中"
     },
     "player_fragment_failed_singular": {
-        "message": "$1 の分割処理に失敗しました! クリックで再試行します。"
+        "message": "$1個のフラグメント取得に失敗！クリックして再試行"
     },
     "player_fragment_failed_plural": {
-        "message": "$1 の分割処理に失敗しました! クリックで再試行します。"
+        "message": "$1個のフラグメント取得に失敗！クリックして再試行"
     },
     "player_fragment_allbuffered": {
-        "message": "100% バッファー済み"
+        "message": "100% バッファ済み"
     },
     "player_welcometext": {
-        "message": "FastStream v$1 へようこそ!"
+        "message": "FastStream v$1へようこそ！"
     },
     "player_nosource_alert": {
-        "message": "ソースは読み込まれていません!"
+        "message": "ソースが読み込まれていません！"
     },
     "player_archive_loading": {
-        "message": "$1% のアーカイブを読み込み中..."
+        "message": "アーカイブを読み込み中... $1%"
     },
     "player_archive_loaded": {
-        "message": "アーカイブを読み込みました!"
+        "message": "アーカイブを読み込みました！"
     },
     "player_archive_fail": {
-        "message": "アーカイブの読み込みに失敗しました!"
+        "message": "アーカイブの読み込みに失敗しました！"
     },
     "player_filename_prompt": {
-        "message": "ファイル名を入力"
+        "message": "ファイル名を入力してください"
     },
     "player_screenshot_saving": {
-        "message": "スクリーンショットを撮る..."
+        "message": "スクリーンショットを撮影中..."
     },
     "player_screenshot_saved": {
-        "message": "スクリーンショットを保存しました!"
+        "message": "スクリーンショットを保存しました！"
     },
     "player_screenshot_fail": {
-        "message": "スクリーンショットの撮影に失敗しました!"
+        "message": "スクリーンショットの撮影に失敗しました！"
     },
     "player_savevideo_inprogress_alert": {
-        "message": "すでに保存済みです!"
+        "message": "すでに保存処理を実行中です！"
     },
     "player_savevideo_unsupported": {
-        "message": "この動画は保存に対応していません!"
+        "message": "この動画は保存に対応していません！"
     },
     "player_savevideo_partial_confirm": {
-        "message": "動画のダウンロードが完了していません! 本当に保存をしますか?"
+        "message": "動画のダウンロードがまだ完了していません。このまま保存しますか？"
     },
     "player_savevideo_incognito_confirm": {
-        "message": "シークレットモードでは、RAM を使用して動画をバッファーします。コンピューターに動画全体を保存するのに必要なメモリがない可能性があります。\n続行してもよろしいですか?"
+        "message": "シークレットモードではメモリ（RAM）を使用して動画をバッファします。メモリが不足し、動画全体を保存できない可能性があります。\n続行してもよろしいですか？"
     },
     "player_savevideo_reencode": {
-        "message": "保存には再エンコードが必要です。これには時間がかかる場合があります。続行しますか?"
+        "message": "保存には再エンコードが必要です。処理に時間がかかる場合がありますが、続行しますか？"
     },
     "player_savevideo_cancelling": {
-        "message": "キャンセル中..."
+        "message": "保存をキャンセル中..."
     },
     "player_savevideo_cancelled": {
-        "message": "保存がキャンセルされました!"
+        "message": "保存がキャンセルされました！"
     },
     "player_savevideo_start": {
         "message": "保存中..."
     },
     "player_savevideo_progress": {
-        "message": "$1% を保存中"
+        "message": "保存中 $1%"
     },
     "player_savevideo_fail": {
-        "message": "動画の保存に失敗しました!"
+        "message": "動画の保存に失敗しました！"
     },
     "player_savevideo_failed_ask_archive": {
-        "message": "動画の保存に失敗しました!\n代わりにプレーヤーのバッファーストレージをアーカイブしますか?\n- アーカイブファイルをプレーヤーにドラッグ&ドロップで読み込みます"
+        "message": "動画の保存に失敗しました！\n代わりに、プレーヤーのバッファをアーカイブファイルとして保存しますか？\n- 作成したアーカイブファイルは、プレーヤーへドラッグ&ドロップして読み込めます"
     },
     "player_savevideo_complete": {
-        "message": "保存が完了しました!"
+        "message": "保存が完了しました！"
     },
     "player_archiver_progress": {
-        "message": "$1% をアーカイブ中"
+        "message": "アーカイブ中 $1%"
     },
     "player_archiver_saved": {
-        "message": "アーカイブを保存しました!"
+        "message": "アーカイブを保存しました！"
     },
     "player_quality_current": {
         "message": "(現在)"
@@ -540,76 +540,76 @@
         "message": "(不明)"
     },
     "player_buffer_incognito_warning": {
-        "message": "シークレットモードでプリダウンロードに必要な空き容量がないため、$1 がバッファーされます"
+        "message": "シークレットモードでは事前ダウンロードに必要な空き容量がないため、$1をバッファします"
     },
     "player_buffer_storage_warning": {
-        "message": "ビデオのサイズが制限を超えています、$1 バッファリングします"
+        "message": "動画サイズが上限を超えているため、$1をバッファします"
     },
     "player_error_drm": {
-        "message": "読み込みに失敗しました! DRM には対応していません!"
+        "message": "読み込みに失敗しました！DRMには対応していません！"
     },
     "player_error_load": {
-        "message": "動画の読み込みに失敗しました!"
+        "message": "動画の読み込みに失敗しました！"
     },
     "player_vpn_allow": {
-        "message": "Firefox VPN で再生"
+        "message": "Firefox VPNで再生"
     },
     "player_vpn_allow_tooltip": {
-        "message": "このページは Firefox VPN 経由で動画を取得しています。FastStream のリクエストは除外され、サイトがそれらを拒否する可能性があります。クリックすると、FastStream が同じ接続を使用できるようになります（1回のみ、FastStream の権限ページで）。"
+        "message": "このページはFirefox VPN経由で動画を取得しているため、そのままではFastStreamのリクエストがVPNを通らずサイトに拒否される場合があります。クリックして権限ページで1度許可すると、FastStreamも同じ接続を使用できるようになります。"
     },
     "source_copied": {
-        "message": "URL をクリップボードにコピーしました!"
+        "message": "URLをクリップボードにコピーしました！"
     },
     "player_source_copybtn": {
         "message": "コピー"
     },
     "player_source_copybtn_label": {
-        "message": "ソースの URL、ヘッダー、モードをクリップボードにコピー"
+        "message": "ソースのURL、ヘッダー、モードをクリップボードにコピー"
     },
     "player_source_copybtn_copied": {
-        "message": "コピー済み!"
+        "message": "コピー済み！"
     },
     "player_source_autodetect": {
         "message": "自動検出"
     },
     "player_source_direct": {
-        "message": "ダイレクト"
+        "message": "直接再生"
     },
     "player_source_accelmp4": {
-        "message": "高速化された MP4"
+        "message": "MP4 (高速化)"
     },
     "player_source_accelhls": {
-        "message": "高速化された HLS"
+        "message": "HLS (高速化)"
     },
     "player_source_acceldash": {
-        "message": "高速化された DASH"
+        "message": "DASH (高速化)"
     },
     "player_source_accelyt": {
-        "message": "高速化された YouTube"
+        "message": "YouTube (高速化)"
     },
     "player_source_accelvm": {
-        "message": "高速化された Vimeo"
+        "message": "Vimeo (高速化)"
     },
     "player_source_accelpanopto": {
-        "message": "高速化された Panopto"
+        "message": "Panopto (高速化)"
     },
     "player_source_mode": {
         "message": "モード"
     },
     "player_source_mode_auto_error": {
-        "message": "プレーヤーモードを選択してください!"
+        "message": "プレーヤーモードを選択してください！"
     },
     "player_source_url_placeholder": {
-        "message": "ソースの URL"
+        "message": "ソースURL"
     },
     "player_source_headerbtn": {
-        "message": "ヘッダーを上書き ($1)"
+        "message": "ヘッダー上書き ($1)"
     },
     "player_source_headerbtn_label": {
-        "message": "ヘッダー上書き入力へ切り替え"
+        "message": "ヘッダー上書きの入力欄を表示/非表示"
     },
     "player_source_headerbtn_disabled": {
-        "message": "ヘッダーを上書き (拡張機能のみ)"
+        "message": "ヘッダー上書き (拡張機能のみ)"
     },
     "player_source_playbtn": {
         "message": "再生"
@@ -624,19 +624,19 @@
         "message": "削除"
     },
     "player_source_headers_label": {
-        "message": "ヘッダーの上書き入力"
+        "message": "ヘッダー上書き入力欄"
     },
     "player_source_headers_placeholder": {
-        "message": "ヘッダー名: ヘッダーの値\nヘッダー2の名: ヘッダー2の値"
+        "message": "ヘッダー名: ヘッダー値\nヘッダー名2: ヘッダー値2"
     },
     "player_source_nonelisted": {
-        "message": "ソースの一覧がありません"
+        "message": "ソースはありません"
     },
     "player_source_onelisted": {
-        "message": "1 件のソースの一覧"
+        "message": "1件のソース"
     },
     "player_source_multilisted": {
-        "message": "$1 件のソースの一覧"
+        "message": "$1件のソース"
     },
     "player_source_addbtn": {
         "message": "ソースを追加"
@@ -645,7 +645,7 @@
         "message": "ソースをクリア"
     },
     "player_audioconfig_duplicate_profile": {
-        "message": "($1 のファイルから読み込み済み)"
+        "message": "($1にファイルから読み込み済み)"
     },
     "player_audioconfig_create_profile": {
         "message": "新規プロファイルを作成"
@@ -654,7 +654,7 @@
         "message": "ファイルからプロファイルをインポート"
     },
     "player_audioconfig_import_invalid": {
-        "message": "無効なプロファイルファイル"
+        "message": "無効なプロファイルファイルです"
     },
     "player_audioconfig_profile": {
         "message": "プロファイル"
@@ -666,7 +666,7 @@
         "message": "プロファイルを読み込む"
     },
     "player_audioconfig_profile_loaded": {
-        "message": "プロファイルを読み込みました!"
+        "message": "プロファイルを読み込みました！"
     },
     "player_audioconfig_profile_save": {
         "message": "プロファイルを保存"
@@ -675,13 +675,13 @@
         "message": "保存中..."
     },
     "player_audioconfig_profile_saved": {
-        "message": "プロファイルを保存しました!"
+        "message": "プロファイルを保存しました！"
     },
     "player_audioconfig_profile_download": {
         "message": "プロファイルをダウンロード"
     },
     "player_audioconfig_profile_downloaded": {
-        "message": "ダウンロードしました!"
+        "message": "ダウンロードしました！"
     },
     "player_audioconfig_profile_delete": {
         "message": "削除"
@@ -690,22 +690,22 @@
         "message": "削除中..."
     },
     "player_audioconfig_profile_deleted": {
-        "message": "削除しました!"
+        "message": "削除しました！"
     },
     "audiomixer_title": {
         "message": "オーディオチャンネルミキサー"
     },
     "audiomixer_volume_master_handle_label": {
-        "message": "$1 のゲインは $2 dB ($3%) です。矢印キーで調整します。M キーでモノラルを切り替えます"
+        "message": "$1のゲインは$2 dB ($3%) です。矢印キーで調整し、Mキーでモノラルを切り替えます"
     },
     "audiomixer_volume_handle_label": {
-        "message": "$1 のゲインは $2 dB ($3%) です。矢印キーで調整します。M キーでミュートを切り替えます"
+        "message": "$1のゲインは$2 dB ($3%) です。矢印キーで調整し、Mキーでミュートを切り替えます"
     },
     "audiomixer_solo_label": {
         "message": "ソロ"
     },
     "audiomixer_mute_label": {
-        "message": "消音"
+        "message": "ミュート"
     },
     "audiomixer_mono": {
         "message": "モノ"
@@ -726,7 +726,7 @@
         "message": "減衰"
     },
     "audiocrosstalk_colorgain": {
-        "message": "色付け"
+        "message": "最大色付け量"
     },
     "audiocrosstalk_microdelay": {
         "message": "Delta T"
@@ -741,7 +741,7 @@
         "message": "スピーカー間の距離"
     },
     "audiocrosstalk_headdistance": {
-        "message": "ヘッド間の距離"
+        "message": "頭部までの距離"
     },
     "audiocompressor_title": {
         "message": "オーディオコンプレッサー"
@@ -780,7 +780,7 @@
         "message": "ゲイン: $1dB"
     },
     "audioeq_qscroll_instructions": {
-        "message": "スクロールで Q を変更"
+        "message": "スクロールでQ値を変更"
     },
     "audioconvolver_title": {
         "message": "オーディオコンボリューションフィルター"
@@ -816,46 +816,46 @@
         "message": "コンボリューション無効"
     },
     "audioconvolver_downmix_on": {
-        "message": "ダウンミックス前"
+        "message": "事前にダウンミックス"
     },
     "audioconvolver_downmix_off": {
         "message": "ダウンミックスなし"
     },
     "options_title": {
-        "message": "FastStream のオプション"
+        "message": "FastStreamオプション"
     },
     "options_search_placeholder": {
         "message": "検索"
     },
     "options_reviewbanner_header": {
-        "message": "FastStream にご満足いただけましたか? 評価をお願いします!"
+        "message": "FastStreamを気に入っていただけましたか？ぜひレビューをお願いします！"
     },
     "options_reviewbanner_body": {
-        "message": "FastStream はボランティアによって維持されている趣味なプロジェクトです。改善すべき事を知るためにフィードバックをいただければ幸いです。お気軽にお申し付けください:"
+        "message": "FastStreamはボランティアによって運営されている趣味のプロジェクトです。改善点を把握するための大切な手がかりになりますので、ぜひフィードバックをお寄せください。次のような内容をお気軽にお聞かせください:"
     },
     "options_reviewbanner_l1": {
-        "message": "使用方法"
+        "message": "どのように使っているか"
     },
     "options_reviewbanner_l2": {
-        "message": "バグに遭遇した場合"
+        "message": "遭遇したバグ"
     },
     "options_reviewbanner_l3": {
         "message": "機能のリクエスト"
     },
     "options_reviewbanner_end": {
-        "message": "私たちはアクセシビリティについても非常に重視をしています。現在のバージョンに不足している機能があった場合は、リクエストをしてください。できるだけ早く対応をします。"
+        "message": "また、アクセシビリティも非常に重視しています。現在のバージョンで不足している配慮や機能が必要でしたら、ぜひリクエストをお送りください。できる限り迅速に対応いたします。"
     },
     "options_reviewbanner_rate": {
-        "message": "OK、FastStream を評価する"
+        "message": "OK、FastStreamのレビューを書く"
     },
     "options_reviewbanner_norate": {
-        "message": "評価しない :("
+        "message": "レビューしない :("
     },
     "options_feedback_header": {
-        "message": "フィードバックをお願いします!"
+        "message": "フィードバックはありますか？"
     },
     "options_feedback_reason": {
-        "message": "あなたの意見を聞かせてください! 短いフォームを記入してください。私たちはあなたを追跡していないので、改善する唯一の方法です。"
+        "message": "ぜひご意見をお聞かせください！簡単なフォームへのご記入をお願いします。ユーザーを一切追跡していないため、これが改善につながる唯一の方法です。"
     },
     "options_feedback_yes": {
         "message": "はい、フィードバックを送信します"
@@ -867,13 +867,13 @@
         "message": "フィードバックフォーム"
     },
     "options_update_header": {
-        "message": "アップデートが利用可能です!"
+        "message": "アップデートが利用可能です！"
     },
     "options_update_body": {
-        "message": "FastStream v$1 が利用可能です (現在のバージョン v$2)。アップデートしますか?"
+        "message": "FastStream v$1が利用可能です（現在のバージョン: v$2）。アップデートしますか？"
     },
     "options_update_go": {
-        "message": "GitHub に移動"
+        "message": "GitHubに移動"
     },
     "options_update_no": {
         "message": "このアップデートを無視"
@@ -882,16 +882,16 @@
         "message": "リセット"
     },
     "options_video_header": {
-        "message": "動画のオプション"
+        "message": "映像設定"
     },
     "options_video_body": {
-        "message": "動画に CSS フィルタを適用します。ピクチャー イン ピクチャー (PiP) では動作しません。"
+        "message": "動画にCSSフィルターを適用します。ピクチャーインピクチャーでは動作しません。"
     },
     "options_video_zoom": {
-        "message": "ビデオズーム"
+        "message": "映像ズーム"
     },
     "options_video_delay": {
-        "message": "Video Delay"
+        "message": "映像の遅延"
     },
     "options_video_brightness": {
         "message": "明るさ"
@@ -909,13 +909,16 @@
         "message": "セピア"
     },
     "options_video_invert": {
-        "message": "反転"
+        "message": "色反転"
     },
     "options_video_hue": {
         "message": "色相の回転"
     },
+    "options_video_aspect_ratio": {
+        "message": "アスペクト比"
+    },
     "options_video_daltonizer_type": {
-        "message": "色覚異常の矯正"
+        "message": "色覚補正"
     },
     "options_video_daltonizer_strength": {
         "message": "強度"
@@ -924,82 +927,82 @@
         "message": "なし"
     },
     "options_video_daltonizer_protanomaly": {
-        "message": "Protanomaly"
+        "message": "1型3色覚（赤緑）"
     },
     "options_video_daltonizer_deuteranomaly": {
-        "message": "Deuteranomaly"
+        "message": "2型3色覚（赤緑）"
     },
     "options_video_daltonizer_tritanomaly": {
-        "message": "Tritanomaly"
+        "message": "3型3色覚（青黄）"
     },
     "options_general_header": {
         "message": "一般設定"
     },
     "options_general_predownload": {
-        "message": "可能な場合は動画全体をバックグラウンドで事前にダウンロードする"
+        "message": "可能な場合、バックグラウンドで動画全体を事前ダウンロードする"
     },
     "options_general_targetspeed": {
-        "message": "プリダウンローダーのターゲット速度"
+        "message": "事前ダウンロードの目標速度"
     },
     "options_general_maxsize": {
-        "message": "プリダウンローダーの最大サイズ"
+        "message": "事前ダウンロードする動画の最大サイズ"
     },
     "options_general_previewenabled": {
-        "message": "タイムライン上でマウスを移動するとプレビューが表示されます"
+        "message": "タイムラインにカーソルを合わせるとプレビューを表示する"
     },
     "options_general_analyze": {
-        "message": "イントロ/アウトロが付いた動画を自動的に解析する\n(CPU パフォーマンスに問題がある場合は OFF にしてください)"
+        "message": "連続する動画を自動解析してイントロ/アウトロを検出する\n（CPUパフォーマンスに問題がある場合はオフにしてください）"
     },
     "options_general_storeprogress": {
         "message": "最後に視聴した位置から動画を再生する"
     },
     "options_general_autosub": {
-        "message": "自動的に最適な字幕トラックを有効化する\n(字幕設定でデフォルトの言語を変更できます)"
+        "message": "見つかった最適な字幕トラックを自動的に有効にする\n（デフォルト言語は字幕設定で変更できます）"
     },
     "options_general_stream": {
-        "message": "プレイリスト URL (.m3u8/.mpd) を開くときに HLS/DASH ストリームを再生するプレーヤーを使用する"
+        "message": "プレイリストURL（.m3u8/.mpd）を開いたとき、FastStreamプレーヤーでHLS/DASHストリームを再生する"
     },
     "options_general_mp4": {
-        "message": "動画の URL (.mp4) を開くときにMP4 の動画を再生するプレーヤーを使用する"
+        "message": "動画URL（.mp4）を開いたとき、FastStreamプレーヤーでMP4動画を再生する"
     },
     "options_general_seekstep": {
-        "message": "シークキーバインドのベースステップサイズ (秒)"
+        "message": "シークキーの基本移動幅（秒）"
     },
     "options_general_replace_delay": {
-        "message": "プレーヤーを自動的に置き換える前の遅延 (ミリ秒)"
+        "message": "プレーヤーを自動的に置き換えるまでの待機時間（ミリ秒）"
     },
     "options_general_autoplayyt": {
-        "message": "YouTube 動画の自動再生"
+        "message": "可能な場合、YouTube動画を自動再生する"
     },
     "options_general_autoplaynext": {
-        "message": "次の動画の自動再生"
+        "message": "現在の動画が終了したら次の動画を自動再生する"
     },
     "options_general_quality": {
-        "message": "動画の品質"
+        "message": "デフォルトの画質"
     },
     "options_general_clickaction": {
-        "message": "シングルクリック時のアクション"
+        "message": "シングルクリック時の動作"
     },
     "options_general_dblclickaction": {
-        "message": "ダブルクリック時のアクション"
+        "message": "ダブルクリック時の動作"
     },
     "options_general_tplclickaction": {
-        "message": "トリプルクリック時のアクション"
+        "message": "トリプルクリック時の動作"
     },
     "options_general_clickaction_nothing": {
         "message": "何もしない"
     },
     "options_general_clickaction_playpause": {
-        "message": "再生/一時停止に切り替え"
+        "message": "再生/一時停止を切り替え"
     },
     "options_general_clickaction_fullscreen": {
-        "message": "フルスクリーンに切り替え"
+        "message": "フルスクリーンを切り替え"
     },
     "options_general_clickaction_windowedfullscreen": {
-        "message": "ウィンドウド フルスクリーンに切り替え"
+        "message": "ウィンドウ内フルスクリーンを切り替え"
     },
     "options_general_clickaction_pip": {
-        "message": "ピクチャー イン ピクチャー (PiP) に切り替え"
+        "message": "ピクチャーインピクチャーを切り替え"
     },
     "options_general_clickaction_hidecontrols": {
         "message": "コントロールを非表示"
@@ -1008,16 +1011,16 @@
         "message": "プレーヤーを非表示"
     },
     "options_general_vischangeaction": {
-        "message": "プレーヤーの可視性が変更されたとき"
+        "message": "プレーヤーの表示状態が変わったとき"
     },
     "options_general_vischangeaction_nothing": {
         "message": "何もしない"
     },
     "options_general_vischangeaction_playpause": {
-        "message": "再生/一時停止に切り替え"
+        "message": "再生/一時停止を切り替え"
     },
     "options_general_vischangeaction_miniplayer": {
-        "message": "ミニプレーヤーに切り替え"
+        "message": "ミニプレーヤーを切り替え"
     },
     "options_general_minipos": {
         "message": "ミニプレーヤーの位置"
@@ -1041,10 +1044,10 @@
         "message": "プレーヤーのカラーテーマ"
     },
     "options_general_color_theme_default": {
-        "message": "デフォルト ダーク"
+        "message": "デフォルトダーク"
     },
     "options_general_color_theme_arctic": {
-        "message": "北極ライト"
+        "message": "アークティックライト"
     },
     "options_general_color_theme_ocean": {
         "message": "オーシャンブルー"
@@ -1053,31 +1056,31 @@
         "message": "ネオンナイト"
     },
     "options_general_color_theme_contrast": {
-        "message": "高コントラスト"
+        "message": "ハイコントラスト"
     },
     "options_general_color_theme_sunset": {
-        "message": "夕焼けの輝き"
+        "message": "サンセットグロウ"
     },
     "options_general_color_theme_forest": {
-        "message": "森の夜"
+        "message": "フォレストナイト"
     },
     "options_general_color_theme_slate": {
-        "message": "スレート単色"
+        "message": "スレートモノ"
     },
     "options_general_color_theme_amethyst": {
-        "message": "アメジストの霞"
+        "message": "アメジストヘイズ"
     },
     "options_general_color_theme_desert": {
-        "message": "砂漠の砂"
+        "message": "デザートサンド"
     },
     "options_general_color_theme_mint": {
         "message": "フレッシュミント"
     },
     "options_general_vischangeaction_pip": {
-        "message": "ピクチャー イン ピクチャー (PiP) に切り替え"
+        "message": "ピクチャーインピクチャーを切り替え"
     },
     "options_general_ytclient": {
-        "message": "使用する YouTube クライアント (YouTube の問題がある場合に変更してください)"
+        "message": "使用するYouTubeクライアント（問題が発生する場合は変更してみてください）"
     },
     "options_export_header": {
         "message": "設定のインポート/エクスポート"
@@ -1092,37 +1095,37 @@
         "message": "キーボードショートカット"
     },
     "options_keybinds_body": {
-        "message": "キーバインドはプレーヤーをフォーカス時のみ有効です。"
+        "message": "ショートカットキーは、プレーヤーにフォーカスしているときのみ有効です。"
     },
     "options_keybinds_reset": {
         "message": "デフォルトにリセット"
     },
     "options_autourl_header": {
-        "message": "URL で自動的に有効化"
+        "message": "自動有効化するURL"
     },
     "options_autourl_body": {
-        "message": "これらの URL にアクセスすると自動的に拡張機能が有効化され、離れる事で無効化されます。1 行に 1 つの URL があり、その URL で始まるページも一致します。正規表現の場合は、先頭にチルダ (~) を付けます。1 行に 1 つの正規表現となります。"
+        "message": "指定したURLにアクセスすると拡張機能が自動的に有効になり、離れると無効になります。1行に1つずつURLを入力してください（指定したURLで始まるページにも適用されます）。正規表現を使用する場合は、先頭にチルダ「~」を付けて1行に1つずつ記述します。特定のサイトを除外する場合は、先頭に感嘆符「!」を付けてください。"
     },
     "options_autourl_hint": {
-        "message": "ヒント: 正規表現のテストができます"
+        "message": "ヒント: 正規表現のテストはこちら:"
     },
     "options_pattern_header": {
         "message": "カスタムソースパターン"
     },
     "options_pattern_body": {
-        "message": "これらのパターンは、Web ページ上のカスタム動画ソースを検出するために使用されます。順番に適用され、最初に一致したものが使用されます。上級者向け。"
+        "message": "Webページ上のカスタム動画ソースを検出するためのパターンです。上から順に適用され、最初に一致したものが使用されます。上級者向けの機能です。"
     },
     "options_help_header": {
         "message": "ヘルプ"
     },
     "options_help_welcome": {
-        "message": "ようこそのページ"
+        "message": "ウェルカムページ"
     },
     "options_help_issues": {
         "message": "問題を報告"
     },
     "subtitles_settings_fontFamily": {
-        "message": "フォントファミリー"
+        "message": "フォントの種類"
     },
     "subtitles_settings_fontWeight": {
         "message": "フォントの太さ"
@@ -1164,39 +1167,36 @@
         "message": "エラー: $1"
     },
     "error_popup_body": {
-        "message": "このエラーを開発者に報告してください: https://github.com/Andrews54757/FastStream/issues 以下にスタックトレースが表示されます:"
+        "message": "以下のスタックトレースを添えて、 https://github.com/Andrews54757/FastStream/issues から開発者へこのエラーを報告してください:"
     },
     "error_popup_send": {
         "message": "エラーを報告"
     },
     "yt_error_login_required": {
-        "message": "申し訳ありませんが、FastStream は YouTube にログインする必要がある動画をサポートしていません。"
+        "message": "申し訳ありませんが、FastStreamはYouTubeへのログインが必要な動画には対応していません。"
     },
     "player_outofstorage": {
-        "message": "警告: お使いのブラウザはファイルストレージ機能を完全にはサポートしていません。これは、ブラウザのストレージ容量が不足しているか、長時間再起動されていないためです。一部の機能が期待通りに動作しない場合があります。"
+        "message": "警告: お使いのブラウザではファイルストレージ機能が完全には利用できません。ブラウザのストレージ容量が不足しているか、長時間再起動されていないことが原因の可能性があります。一部の機能が正常に動作しない場合があります。"
     },
     "yterror_popup_body": {
-        "message": "FastStream には、YouTube 動画の再生に必要な userScript 権限がありません！"
+        "message": "FastStreamには、YouTube動画の再生に必要なuserScript権限がありません！"
     },
     "yterror_popup": {
-        "message": "YouTube 権限エラー"
+        "message": "YouTubeの権限エラー"
     },
     "yterror_fix": {
         "message": "権限を修正"
     },
     "yterror_permission_granted": {
-        "message": "権限が付与されました！YouTube 動画を再生するには、ページをリロードしてください。"
+        "message": "権限が付与されました！YouTube動画を再生するには、ページを再読み込みしてください。"
     },
     "ytslowdown_popup": {
-        "message": "YouTubeの速度低下に関する通知"
+        "message": "YouTubeの速度低下に関するお知らせ"
     },
     "ytslowdown_popup_body": {
-        "message": "YouTube の変更により、動画の初期読み込み時間が遅くなる可能性があります。これは、YouTube が広告の遅延を強制するようになったためで、FastStream は動画の読み込みを開始する前に待機する必要があります。残念ながら、この問題には回避策がありません。ご理解いただきありがとうございます。"
+        "message": "YouTube側の仕様変更により、動画の初期読み込みに時間がかかる場合があります。これはYouTubeが広告のための待機時間を設けるようになったためであり、FastStreamも動画の読み込みを開始する前に待機する必要があります。残念ながら、この問題に対する回避策はありません。ご理解のほどよろしくお願いいたします。"
     },
     "ytslowdown_ok": {
         "message": "OK"
-    },
-    "options_video_aspect_ratio": {
-        "message": "Aspect Ratio"
     }
 }
