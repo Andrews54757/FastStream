@@ -1,0 +1,1202 @@
+{
+    "extension_name": {
+        "message": "مشغّل الفيديو FastStream"
+    },
+    "extension_description": {
+        "message": "بث بلا تخزين مؤقت. إصلاح مشغّلات الفيديو السيئة على الإنترنت."
+    },
+    "extension_toggle_label": {
+        "message": "تشغيل/إيقاف FastStream"
+    },
+    "welcome_page_title": {
+        "message": "مرحبًا بك في FastStream"
+    },
+    "welcome_page_usage_header": {
+        "message": "طريقة الاستخدام"
+    },
+    "welcome_page_usage_content0": {
+        "message": "هناك أربع طرق لاستخدام FastStream"
+    },
+    "welcome_page_usage_content1": {
+        "message": "يمكنك الذهاب إلى موقع فيه بث فيديو، وتفعيل FastStream بالنقر على الأيقونة. شغّل البث وسيُستبدل المشغّل تلقائيًا بـ FastStream"
+    },
+    "welcome_page_usage_content2": {
+        "message": "يمكنك فتح علامة تبويب جديدة، والضغط على أيقونة الإضافة للانتقال إلى المشغّل."
+    },
+    "welcome_page_usage_content3": {
+        "message": "إذا كان الخيار مفعّلًا، فانتقل إلى رابط mp4/mpd/m3u8 وسيشغّله المشغّل."
+    },
+    "welcome_page_usage_content4": {
+        "message": "أبقِ المشغّل مفتوحًا في علامة تبويب جديدة وسيجمع المصادر أثناء تصفحك في أماكن أخرى."
+    },
+    "welcome_page_usage_end": {
+        "message": "شكرًا لتثبيت FastStream! يُرجى إخبارنا إن واجهت أي مشكلات أو كانت لديك اقتراحات."
+    },
+    "welcome_page_keybinds_header": {
+        "message": "عناصر التحكم الافتراضية بلوحة المفاتيح"
+    },
+    "welcome_page_keybinds_content0": {
+        "message": "يمكنك تغيير اختصارات المفاتيح هذه من إعدادات الإضافة"
+    },
+    "welcome_page_keybinds_content1": {
+        "message": "مفاتيح الأسهم - التقديم/الإرجاع ثانية واحدة"
+    },
+    "welcome_page_keybinds_content2": {
+        "message": "المفاتيح - التقديم/الإرجاع 10 ثوانٍ"
+    },
+    "welcome_page_keybinds_content3": {
+        "message": "المفتاح - التراجع عن الانتقال"
+    },
+    "welcome_page_keybinds_content4": {
+        "message": "مفاتيح الأسهم - رفع/خفض الصوت 10%"
+    },
+    "welcome_page_keybinds_content5": {
+        "message": "- ملء الشاشة"
+    },
+    "welcome_page_keybinds_content6": {
+        "message": "- زيادة/تقليل الطلبات المتزامنة"
+    },
+    "welcome_page_keybinds_content7": {
+        "message": "- مفتاح فرض إعادة المحاولة - استخدمه لإعادة محاولة التنزيلات الفاشلة"
+    },
+    "welcome_page_keybinds_content8": {
+        "message": "- تخطي المقدمة/الخاتمة إن وُجدت"
+    },
+    "welcome_page_keybinds_content9": {
+        "message": "- إخفاء/إظهار المشغّل"
+    },
+    "perms_page_title": {
+        "message": "أذونات FastStream"
+    },
+    "perms_page_about_header": {
+        "message": "عن الأذونات التي يحتاجها FastStream"
+    },
+    "perms_page_about_content0": {
+        "message": "لكي تعمل الإضافة، تحتاج إلى أذونات معيّنة. تُستخدم هذه الأذونات للوظائف الأساسية فقط."
+    },
+    "perms_page_about_content1": {
+        "message": "لا يجمع FastStream أي بيانات منك. ولا يتتبعك. ولا يرسل أي بيانات إلى أي خوادم. بل ليس لديه خادم ليرسل إليه البيانات أصلًا."
+    },
+    "perms_page_about_content2": {
+        "message": "لا تثق بي؟ الشيفرة المصدرية لـ FastStream متاحة على"
+    },
+    "perms_page_about_content3": {
+        "message": "يمكنك الاطلاع على الشيفرة بنفسك، أو تثبيت نسختك المخصّصة يدويًا باتباع التعليمات."
+    },
+    "perms_page_breakdown_header": {
+        "message": "تفصيل الأذونات"
+    },
+    "perms_page_breakdown_content0": {
+        "message": "إليك تفصيل الأذونات التي يحتاجها FastStream وسبب حاجته إليها."
+    },
+    "perms_page_breakdown_content1": {
+        "message": "ملاحظة: قد تشير الأمثلة المرتبطة إلى نسخة أقدم من الشيفرة، لكن الفكرة العامة يجب أن تبقى نفسها. القائمة ليست شاملة، والعناصر مرتبة حسب الأهمية."
+    },
+    "perms_page_breakdown_perm1h": {
+        "message": "الوصول إلى جميع المواقع وتعديلها"
+    },
+    "perms_page_breakdown_perm1d": {
+        "message": "يحتاج FastStream إلى الوصول إلى جميع المواقع ليتمكن من حقن المشغّل في الموقع مباشرة. فهو يحقن سكربت محتوى في المواقع التي تزورها من أجل:"
+    },
+    "perms_page_breakdown_perm1r1": {
+        "message": "تحديد أكبر عنصر فيديو ظاهر لاستبداله بالمشغّل."
+    },
+    "perms_page_breakdown_perm1r2": {
+        "message": "تفعيل أذونات ملء الشاشة عند حقن المشغّل داخل إطار."
+    },
+    "perms_page_breakdown_perm1r3": {
+        "message": "استخراج عناصر الترجمة <track> من الصفحة."
+    },
+    "perms_page_breakdown_perm2h": {
+        "message": "الوصول إلى واجهة webRequest API"
+    },
+    "perms_page_breakdown_perm2d": {
+        "message": "يحتاج FastStream إلى اعتراض طلبات HTTP المرسلة إلى مصادر الفيديو من أجل:"
+    },
+    "perms_page_breakdown_perm2r1": {
+        "message": "تحديد مصادر الفيديو"
+    },
+    "perms_page_breakdown_perm3h": {
+        "message": "الوصول إلى واجهة declarativeNetRequest API"
+    },
+    "perms_page_breakdown_perm3d": {
+        "message": "يحتاج FastStream إلى تعديل ترويسات HTTP لطلبات محددة من أجل:"
+    },
+    "perms_page_breakdown_perm3r1": {
+        "message": "تجاوز الترويسات لمصادر الفيديو."
+    },
+    "perms_page_breakdown_perm4h": {
+        "message": "تخزين البيانات في متصفحك"
+    },
+    "perms_page_breakdown_perm4d": {
+        "message": "يحتاج FastStream إلى تخزين البيانات في متصفحك ليتذكر إعداداتك."
+    },
+    "perms_page_breakdown_perm4r1": {
+        "message": "خيارات الإضافة العامة."
+    },
+    "perms_page_breakdown_perm5h": {
+        "message": "الوصول إلى واجهة tabs API"
+    },
+    "perms_page_breakdown_perm5d": {
+        "message": "يحتاج FastStream إلى إرسال الرسائل بين المشغّلات وسكربتات المحتوى في كل علامة تبويب."
+    },
+    "perms_page_breakdown_perm5r1": {
+        "message": "إرسال المصادر إلى المشغّلات من سكربت الخلفية."
+    },
+    "perms_page_breakdown_perm6h": {
+        "message": "الوكيل (اختياري)"
+    },
+    "perms_page_breakdown_perm6d": {
+        "message": "يُستخدم فقط مع Firefox VPN. يعرضه Firefox على أنه تحكّم في إعدادات الوكيل في المتصفح، لكن FastStream لا يغيّر أي إعداد: فهو يرسل طلباته الخاصة لمقطع الفيديو بالطريقة نفسها التي مرّت بها طلبات الصفحة، أي عبر VPN. ومن دونه، يرفض الموقع الذي يربط الفيديو بعنوان VPN طلبات FastStream. يطلبه المشغّل في أول مرة يحتاج إليه."
+    },
+    "perms_page_granted": {
+        "message": "ممنوح"
+    },
+    "perms_page_notgranted": {
+        "message": "غير ممنوح، انقر للمنح"
+    },
+    "player_needs_interaction": {
+        "message": "تفاعل مع الصفحة لتفعيل تسريع التنزيل"
+    },
+    "player_skipintro": {
+        "message": "تخطي المقدمة"
+    },
+    "player_skipoutro": {
+        "message": "تخطي الخاتمة"
+    },
+    "player_nextvideoin": {
+        "message": "الفيديو التالي خلال $1 ث"
+    },
+    "player_hidecontrols": {
+        "message": "إخفاء عناصر التحكم"
+    },
+    "player_loading": {
+        "message": "جارٍ التحميل..."
+    },
+    "player_nosource_header": {
+        "message": "لم يُحمَّل أي مصدر!"
+    },
+    "player_nosource_instruction1": {
+        "message": "اسحب ملف فيديو وأفلته لتشغيله."
+    },
+    "player_nosource_instruction2p1": {
+        "message": "انقر"
+    },
+    "player_nosource_instruction2p2": {
+        "message": "لتحميل المصادر المكتشفة من علامات التبويب الأخرى."
+    },
+    "player_play_label": {
+        "message": "تشغيل الفيديو"
+    },
+    "player_pause_label": {
+        "message": "إيقاف الفيديو مؤقتًا"
+    },
+    "player_next_video_label": {
+        "message": "الفيديو التالي"
+    },
+    "player_previous_video_label": {
+        "message": "الفيديو السابق"
+    },
+    "player_volume_label": {
+        "message": "مستوى الصوت $1%. استخدم مفاتيح الأسهم للضبط، وEnter لتبديل كتم الصوت."
+    },
+    "player_mute_label": {
+        "message": "كتم الصوت"
+    },
+    "player_timestamp_label": {
+        "message": "نسخ الرابط مع الطابع الزمني"
+    },
+    "player_sourcesbrowser_title": {
+        "message": "متصفح المصادر"
+    },
+    "player_sourcesbrowser_open_label": {
+        "message": "فتح متصفح المصادر"
+    },
+    "player_sourcesbrowser_close_label": {
+        "message": "إغلاق متصفح المصادر"
+    },
+    "player_audioconfig_title": {
+        "message": "إعدادات الصوت"
+    },
+    "player_audioconfig_open_label": {
+        "message": "فتح نافذة إعدادات الصوت"
+    },
+    "player_audioconfig_close_label": {
+        "message": "إغلاق نافذة إعدادات الصوت"
+    },
+    "player_opensubtitles_title": {
+        "message": "البحث في OpenSubtitles"
+    },
+    "player_opensubtitles_close_label": {
+        "message": "إغلاق نافذة البحث في OpenSubtitles"
+    },
+    "player_opensubtitles_search_placeholder": {
+        "message": "ابحث بالعنوان أو اسم الملف أو غير ذلك..."
+    },
+    "player_opensubtitles_searchbtn": {
+        "message": "بحث"
+    },
+    "player_opensubtitles_seasonnum": {
+        "message": "رقم الموسم"
+    },
+    "player_opensubtitles_episodenum": {
+        "message": "رقم الحلقة"
+    },
+    "player_opensubtitles_type_all": {
+        "message": "الكل"
+    },
+    "player_opensubtitles_type_movie": {
+        "message": "فيلم"
+    },
+    "player_opensubtitles_type_episode": {
+        "message": "حلقة"
+    },
+    "player_opensubtitles_language": {
+        "message": "اللغة"
+    },
+    "player_opensubtitles_year": {
+        "message": "السنة"
+    },
+    "player_opensubtitles_sortby": {
+        "message": "الترتيب حسب"
+    },
+    "player_opensubtitles_sortby_downloads": {
+        "message": "التنزيلات"
+    },
+    "player_opensubtitles_sortby_date": {
+        "message": "تاريخ الرفع"
+    },
+    "player_opensubtitles_sortby_rating": {
+        "message": "التقييم"
+    },
+    "player_opensubtitles_sortby_votes": {
+        "message": "الأصوات"
+    },
+    "player_opensubtitles_sort": {
+        "message": "الترتيب"
+    },
+    "player_opensubtitles_sort_desc": {
+        "message": "تنازلي"
+    },
+    "player_opensubtitles_sort_asc": {
+        "message": "تصاعدي"
+    },
+    "player_opensubtitles_searching": {
+        "message": "جارٍ البحث..."
+    },
+    "player_opensubtitles_error": {
+        "message": "خطأ: $1"
+    },
+    "player_opensubtitles_disabled": {
+        "message": "تعذّر تعيين الترويسات المناسبة! ثبّت الإضافة لاستخدام هذه الميزة!"
+    },
+    "player_opensubtitles_error_down": {
+        "message": "خدمة OpenSubtitles متوقفة!"
+    },
+    "player_opensubtitles_down_alert": {
+        "message": "فشل التنزيل من OpenSubtitles! يبدو أن خوادمهم متوقفة!"
+    },
+    "player_opensubtitles_noresults": {
+        "message": "لم يُعثر على نتائج!"
+    },
+    "player_opensubtitles_quota": {
+        "message": "تحدّ OpenSubtitles من تنزيلات الترجمات! لم يتبقَّ لك أي تنزيل! تُعاد حصتك خلال $1"
+    },
+    "player_opensubtitles_askopen": {
+        "message": "هل تريد فتح موقع OpenSubtitles لتنزيل ملف الترجمة يدويًا؟"
+    },
+    "player_subtitlesmenu_open_label": {
+        "message": "فتح قائمة الترجمات"
+    },
+    "player_subtitlesmenu_close_label": {
+        "message": "إغلاق قائمة الترجمات"
+    },
+    "player_subtitlesmenu_backbtn": {
+        "message": "رجوع"
+    },
+    "player_subtitlesmenu_settings": {
+        "message": "إعدادات الترجمة"
+    },
+    "player_subtitlesmenu_testbtn": {
+        "message": "اختبار الترجمة"
+    },
+    "player_subtitlesmenu_testbtn_stop": {
+        "message": "إيقاف الاختبار"
+    },
+    "player_subtitlesmenu_uploadbtn": {
+        "message": "رفع ملف"
+    },
+    "player_subtitlesmenu_urlbtn": {
+        "message": "من رابط"
+    },
+    "player_subtitlesmenu_urlprompt": {
+        "message": "أدخل الرابط"
+    },
+    "player_subtitles_addtrack_downloading": {
+        "message": "جارٍ تنزيل مسار الترجمة..."
+    },
+    "player_subtitles_addtrack_success": {
+        "message": "تم تحميل مسار الترجمة!"
+    },
+    "player_subtitles_addtrack_error": {
+        "message": "فشل تحميل مسار الترجمة!"
+    },
+    "player_subtitlesmenu_searchbtn": {
+        "message": "البحث في OpenSubtitles"
+    },
+    "player_subtitlesmenu_clearbtn": {
+        "message": "مسح الترجمات"
+    },
+    "player_subtitlesmenu_settingsbtn": {
+        "message": "إعدادات الترجمة"
+    },
+    "player_subtitlesmenu_resynctool_label": {
+        "message": "أداة إعادة المزامنة"
+    },
+    "player_subtitlesmenu_resynctool_instructions": {
+        "message": "اسحب الترجمات لإعادة مزامنتها"
+    },
+    "player_subtitlesmenu_savetool_label": {
+        "message": "حفظ ملف الترجمة"
+    },
+    "player_subtitlesmenu_removetool_label": {
+        "message": "إزالة مسار الترجمة"
+    },
+    "player_subtitlesmenu_shifttool_label": {
+        "message": "إزاحة الترجمات $1 ث"
+    },
+    "player_subtitlesmenu_shifttool_message": {
+        "message": "تمت إزاحة الترجمات $1 ث"
+    },
+    "player_testsubtitle": {
+        "message": "هذه ترجمة تجريبية"
+    },
+    "player_qualitymenu_label": {
+        "message": "جودة الفيديو"
+    },
+    "player_languagemenu_label": {
+        "message": "اختيار اللغة"
+    },
+    "player_languagemenu_video": {
+        "message": "الفيديو"
+    },
+    "player_languagemenu_audio": {
+        "message": "الصوت"
+    },
+    "player_playbackrate_label": {
+        "message": "سرعة التشغيل"
+    },
+    "player_settings_title": {
+        "message": "إعدادات FastStream"
+    },
+    "player_settings_open_label": {
+        "message": "فتح نافذة الإعدادات"
+    },
+    "player_settings_close_label": {
+        "message": "إغلاق نافذة الإعدادات"
+    },
+    "player_savevideo_label": {
+        "message": "حفظ الفيديو. اضغط ALT مع الاستمرار لحفظ جزء من الفيديو. اضغط SHIFT مع الاستمرار لتفريغ المخزن المؤقت."
+    },
+    "player_screenshot_label": {
+        "message": "التقاط لقطة شاشة"
+    },
+    "player_pip_label": {
+        "message": "صورة داخل صورة"
+    },
+    "player_fullscreen_label": {
+        "message": "تبديل ملء الشاشة"
+    },
+    "player_fullscreen_denied": {
+        "message": "تم رفض أذونات ملء الشاشة!"
+    },
+    "player_windowed_fullscreen_label": {
+        "message": "تبديل ملء النافذة"
+    },
+    "player_skip_forward_label": {
+        "message": "تقديم 10 ث"
+    },
+    "player_skip_backward_label": {
+        "message": "إرجاع 10 ث"
+    },
+    "player_more_label": {
+        "message": "أدوات إضافية"
+    },
+    "player_loop_label": {
+        "message": "تكرار"
+    },
+    "loop_menu_start": {
+        "message": "البداية"
+    },
+    "loop_menu_end": {
+        "message": "النهاية"
+    },
+    "loop_menu_toggle_enabled": {
+        "message": "التكرار مفعّل"
+    },
+    "loop_menu_toggle_disabled": {
+        "message": "التكرار معطّل"
+    },
+    "loop_menu_gif_start": {
+        "message": "جارٍ تسجيل GIF بسرعة 4x..."
+    },
+    "loop_menu_gif_end": {
+        "message": "انتهى تسجيل GIF. جارٍ الحفظ الآن..."
+    },
+    "loop_menu_gif_abort": {
+        "message": "تم إلغاء تسجيل GIF!"
+    },
+    "loop_menu_gif_progress": {
+        "message": "جارٍ حفظ GIF $1%"
+    },
+    "loop_menu_gif_finished": {
+        "message": "انتهى حفظ GIF!"
+    },
+    "player_download_paused": {
+        "message": "التنزيل متوقف مؤقتًا"
+    },
+    "player_fragment_failed_singular": {
+        "message": "فشل $1 جزء! انقر لإعادة المحاولة."
+    },
+    "player_fragment_failed_plural": {
+        "message": "فشلت $1 أجزاء! انقر لإعادة المحاولة."
+    },
+    "player_fragment_allbuffered": {
+        "message": "تم التخزين المؤقت 100%"
+    },
+    "player_welcometext": {
+        "message": "مرحبًا بك في FastStream v$1!"
+    },
+    "player_nosource_alert": {
+        "message": "لم يُحمَّل أي مصدر!"
+    },
+    "player_archive_loading": {
+        "message": "جارٍ تحميل الأرشيف... $1%"
+    },
+    "player_archive_loaded": {
+        "message": "تم تحميل الأرشيف!"
+    },
+    "player_archive_fail": {
+        "message": "فشل تحميل الأرشيف!"
+    },
+    "player_filename_prompt": {
+        "message": "أدخل اسمًا للملف"
+    },
+    "player_screenshot_saving": {
+        "message": "جارٍ التقاط لقطة الشاشة..."
+    },
+    "player_screenshot_saved": {
+        "message": "تم حفظ لقطة الشاشة!"
+    },
+    "player_screenshot_fail": {
+        "message": "فشل التقاط لقطة الشاشة!"
+    },
+    "player_savevideo_inprogress_alert": {
+        "message": "الحفظ جارٍ بالفعل!"
+    },
+    "player_savevideo_unsupported": {
+        "message": "الحفظ غير مدعوم لهذا الفيديو!"
+    },
+    "player_savevideo_partial_confirm": {
+        "message": "لم ينتهِ تنزيل الفيديو بعد! هل أنت متأكد أنك تريد حفظه؟"
+    },
+    "player_savevideo_incognito_confirm": {
+        "message": "يستخدم وضع التصفح المتخفي ذاكرة RAM لتخزين الفيديوهات مؤقتًا. قد لا تكون في جهازك ذاكرة كافية لحفظ الفيديو كاملًا!\nهل أنت متأكد أنك تريد المتابعة؟"
+    },
+    "player_savevideo_reencode": {
+        "message": "يتطلب الحفظ إعادة الترميز. قد يستغرق هذا وقتًا طويلًا. هل تريد المتابعة؟"
+    },
+    "player_savevideo_cancelling": {
+        "message": "جارٍ إلغاء الحفظ..."
+    },
+    "player_savevideo_cancelled": {
+        "message": "تم إلغاء الحفظ!"
+    },
+    "player_savevideo_start": {
+        "message": "جارٍ الحفظ..."
+    },
+    "player_savevideo_progress": {
+        "message": "جارٍ الحفظ $1%"
+    },
+    "player_savevideo_fail": {
+        "message": "فشل حفظ الفيديو!"
+    },
+    "player_savevideo_failed_ask_archive": {
+        "message": "فشل حفظ الفيديو!\nهل تريد أرشفة مخزن المشغّل المؤقت بدلًا من ذلك؟\n- اسحب ملفات الأرشيف وأفلتها على المشغّل لتحميلها"
+    },
+    "player_savevideo_complete": {
+        "message": "اكتمل الحفظ!"
+    },
+    "player_archiver_progress": {
+        "message": "جارٍ الأرشفة $1%"
+    },
+    "player_archiver_saved": {
+        "message": "تم حفظ الأرشيف!"
+    },
+    "player_quality_current": {
+        "message": "(الحالية)"
+    },
+    "player_quality_unknown": {
+        "message": "(غير معروفة)"
+    },
+    "player_buffer_incognito_warning": {
+        "message": "لا توجد مساحة كافية للتنزيل المسبق في وضع التصفح المتخفي، سيُخزَّن مؤقتًا $1"
+    },
+    "player_buffer_storage_warning": {
+        "message": "حجم الفيديو يتجاوز الحدود، سيُخزَّن مؤقتًا $1"
+    },
+    "player_error_drm": {
+        "message": "فشل التحميل! DRM غير مدعوم!"
+    },
+    "player_error_load": {
+        "message": "فشل تحميل الفيديو!"
+    },
+    "player_vpn_allow": {
+        "message": "التشغيل عبر Firefox VPN"
+    },
+    "player_vpn_allow_tooltip": {
+        "message": "تحصل هذه الصفحة على الفيديو عبر Firefox VPN، الذي يستثني طلبات FastStream، وقد يرفضها الموقع. انقر للسماح لـ FastStream باستخدام الاتصال نفسه (مرة واحدة، من صفحة أذونات FastStream)."
+    },
+    "source_copied": {
+        "message": "تم نسخ الرابط إلى الحافظة!"
+    },
+    "player_source_copybtn": {
+        "message": "نسخ"
+    },
+    "player_source_copybtn_label": {
+        "message": "نسخ رابط المصدر والترويسات والوضع إلى الحافظة"
+    },
+    "player_source_copybtn_copied": {
+        "message": "تم النسخ!"
+    },
+    "player_source_autodetect": {
+        "message": "اكتشاف تلقائي"
+    },
+    "player_source_direct": {
+        "message": "مباشر"
+    },
+    "player_source_accelmp4": {
+        "message": "MP4 مُسرَّع"
+    },
+    "player_source_accelhls": {
+        "message": "HLS مُسرَّع"
+    },
+    "player_source_acceldash": {
+        "message": "DASH مُسرَّع"
+    },
+    "player_source_accelyt": {
+        "message": "YouTube مُسرَّع"
+    },
+    "player_source_accelvm": {
+        "message": "Vimeo مُسرَّع"
+    },
+    "player_source_accelpanopto": {
+        "message": "Panopto مُسرَّع"
+    },
+    "player_source_mode": {
+        "message": "الوضع"
+    },
+    "player_source_mode_auto_error": {
+        "message": "يُرجى اختيار وضع للمشغّل!"
+    },
+    "player_source_url_placeholder": {
+        "message": "رابط المصدر"
+    },
+    "player_source_headerbtn": {
+        "message": "تجاوز الترويسات ($1)"
+    },
+    "player_source_headerbtn_label": {
+        "message": "تبديل حقل تجاوز الترويسات"
+    },
+    "player_source_headerbtn_disabled": {
+        "message": "تجاوز الترويسات (للإضافة فقط)"
+    },
+    "player_source_playbtn": {
+        "message": "تشغيل"
+    },
+    "player_source_playbtn_playing": {
+        "message": "قيد التشغيل"
+    },
+    "player_source_playbtn_loading": {
+        "message": "جارٍ التحميل..."
+    },
+    "player_source_deletebtn": {
+        "message": "حذف"
+    },
+    "player_source_headers_label": {
+        "message": "حقل تجاوز الترويسات"
+    },
+    "player_source_headers_placeholder": {
+        "message": "Header-Name: Header Value\nHeader2-Name: Header2 Value"
+    },
+    "player_source_nonelisted": {
+        "message": "لا توجد مصادر"
+    },
+    "player_source_onelisted": {
+        "message": "مصدر واحد"
+    },
+    "player_source_multilisted": {
+        "message": "عدد المصادر: $1"
+    },
+    "player_source_addbtn": {
+        "message": "إضافة مصدر"
+    },
+    "player_source_clearbtn": {
+        "message": "مسح المصادر"
+    },
+    "player_audioconfig_duplicate_profile": {
+        "message": "(حُمّل من ملف في $1)"
+    },
+    "player_audioconfig_create_profile": {
+        "message": "إنشاء ملف تعريف جديد"
+    },
+    "player_audioconfig_import_profile": {
+        "message": "استيراد ملفات التعريف من ملف"
+    },
+    "player_audioconfig_import_invalid": {
+        "message": "ملف ملفات التعريف غير صالح"
+    },
+    "player_audioconfig_profile": {
+        "message": "ملف التعريف"
+    },
+    "player_audioconfig_profile_unnamed": {
+        "message": "ملف تعريف بلا اسم"
+    },
+    "player_audioconfig_profile_load": {
+        "message": "تحميل ملف التعريف"
+    },
+    "player_audioconfig_profile_loaded": {
+        "message": "تم تحميل ملف التعريف!"
+    },
+    "player_audioconfig_profile_save": {
+        "message": "حفظ ملف التعريف"
+    },
+    "player_audioconfig_profile_saving": {
+        "message": "جارٍ الحفظ..."
+    },
+    "player_audioconfig_profile_saved": {
+        "message": "تم حفظ ملف التعريف!"
+    },
+    "player_audioconfig_profile_download": {
+        "message": "تنزيل ملف التعريف"
+    },
+    "player_audioconfig_profile_downloaded": {
+        "message": "تم التنزيل!"
+    },
+    "player_audioconfig_profile_delete": {
+        "message": "حذف"
+    },
+    "player_audioconfig_profile_deleting": {
+        "message": "جارٍ الحذف..."
+    },
+    "player_audioconfig_profile_deleted": {
+        "message": "تم الحذف!"
+    },
+    "audiomixer_title": {
+        "message": "مازج قنوات الصوت"
+    },
+    "audiomixer_volume_master_handle_label": {
+        "message": "كسب $1 هو $2 ديسيبل ($3%). استخدم الأسهم للضبط. اضغط M لتبديل الصوت الأحادي"
+    },
+    "audiomixer_volume_handle_label": {
+        "message": "كسب $1 هو $2 ديسيبل ($3%). استخدم الأسهم للضبط. اضغط M لتبديل الكتم"
+    },
+    "audiomixer_solo_label": {
+        "message": "منفرد"
+    },
+    "audiomixer_mute_label": {
+        "message": "كتم"
+    },
+    "audiomixer_mono": {
+        "message": "أحادي"
+    },
+    "audiomixer_dynamics_label": {
+        "message": "تعديل ديناميكيات القناة"
+    },
+    "audiocrosstalk_title": {
+        "message": "تصحيح التداخل الصوتي"
+    },
+    "audiocrosstalk_enabled": {
+        "message": "تصحيح التداخل مفعّل"
+    },
+    "audiocrosstalk_disabled": {
+        "message": "تصحيح التداخل معطّل"
+    },
+    "audiocrosstalk_decay": {
+        "message": "التضاؤل"
+    },
+    "audiocrosstalk_colorgain": {
+        "message": "أقصى تلوين"
+    },
+    "audiocrosstalk_microdelay": {
+        "message": "فرق الزمن"
+    },
+    "audiocrosstalk_lowbypass": {
+        "message": "تجاوز الترددات المنخفضة"
+    },
+    "audiocrosstalk_highbypass": {
+        "message": "تجاوز الترددات العالية"
+    },
+    "audiocrosstalk_speakerdistance": {
+        "message": "المسافة بين السماعات"
+    },
+    "audiocrosstalk_headdistance": {
+        "message": "المسافة بين الأذنين"
+    },
+    "audiocompressor_title": {
+        "message": "ضاغط الصوت"
+    },
+    "audiocompressor_enabled": {
+        "message": "الضاغط مفعّل"
+    },
+    "audiocompressor_disabled": {
+        "message": "الضاغط معطّل"
+    },
+    "audiocompressor_threshold": {
+        "message": "العتبة"
+    },
+    "audiocompressor_knee": {
+        "message": "الانحناء"
+    },
+    "audiocompressor_ratio": {
+        "message": "النسبة"
+    },
+    "audiocompressor_attack": {
+        "message": "الهجوم"
+    },
+    "audiocompressor_release": {
+        "message": "التحرير"
+    },
+    "audiocompressor_gain": {
+        "message": "الكسب"
+    },
+    "audioeq_title": {
+        "message": "معادل الصوت"
+    },
+    "audioeq_instructions": {
+        "message": "انقر نقرًا مزدوجًا لتغيير النوع"
+    },
+    "audioeq_gain": {
+        "message": "الكسب: $1 ديسيبل"
+    },
+    "audioeq_qscroll_instructions": {
+        "message": "مرّر لتغيير Q"
+    },
+    "audioconvolver_title": {
+        "message": "مرشّح الالتفاف الصوتي"
+    },
+    "audioconvolver_channel": {
+        "message": "القناة"
+    },
+    "audioconvolver_enable": {
+        "message": "تفعيل"
+    },
+    "audioconvolver_normalize": {
+        "message": "تسوية"
+    },
+    "audioconvolver_impulselength": {
+        "message": "طول النبضة"
+    },
+    "audioconvolver_impulseresponse": {
+        "message": "الاستجابة النبضية"
+    },
+    "audioconvolver_selectfile": {
+        "message": "اختيار ملف"
+    },
+    "audioconvolver_enabled": {
+        "message": "الالتفاف مفعّل"
+    },
+    "audioconvolver_convolver": {
+        "message": "المُلتفّ"
+    },
+    "audioconvolver_disable": {
+        "message": "تعطيل"
+    },
+    "audioconvolver_disabled": {
+        "message": "الالتفاف معطّل"
+    },
+    "audioconvolver_downmix_on": {
+        "message": "دمج القنوات قبل"
+    },
+    "audioconvolver_downmix_off": {
+        "message": "بلا دمج للقنوات"
+    },
+    "options_title": {
+        "message": "خيارات FastStream"
+    },
+    "options_search_placeholder": {
+        "message": "بحث"
+    },
+    "options_reviewbanner_header": {
+        "message": "هل يعجبك FastStream؟ اترك تقييمًا!"
+    },
+    "options_reviewbanner_body": {
+        "message": "FastStream مشروع هواية يديره متطوعون. نقدّر ملاحظاتك لأنها تساعدنا على معرفة ما نحسّنه. لا تتردد في إخبارنا:"
+    },
+    "options_reviewbanner_l1": {
+        "message": "كيف تستخدمه"
+    },
+    "options_reviewbanner_l2": {
+        "message": "أي أخطاء تواجهها"
+    },
+    "options_reviewbanner_l3": {
+        "message": "طلبات الميزات"
+    },
+    "options_reviewbanner_end": {
+        "message": "نحن نهتم كثيرًا بإمكانية الوصول أيضًا. إذا احتجت إلى تسهيلات غير موجودة في النسخة الحالية، فيُرجى تقديم طلب وسنعمل عليه في أقرب وقت."
+    },
+    "options_reviewbanner_rate": {
+        "message": "حسنًا، سأقيّم FastStream"
+    },
+    "options_reviewbanner_norate": {
+        "message": "لا أريد التقييم :("
+    },
+    "options_feedback_header": {
+        "message": "هل لديك ملاحظات؟"
+    },
+    "options_feedback_reason": {
+        "message": "يسعدنا أن نسمع منك! يُرجى تعبئة نموذج قصير. فهو الطريقة الوحيدة لنتحسّن لأننا لا نتتبعك."
+    },
+    "options_feedback_yes": {
+        "message": "نعم، لديّ ملاحظات"
+    },
+    "options_feedback_no": {
+        "message": "لا، كل شيء جيد"
+    },
+    "options_help_feedback": {
+        "message": "نموذج الملاحظات"
+    },
+    "options_update_header": {
+        "message": "يتوفر تحديث!"
+    },
+    "options_update_body": {
+        "message": "الإصدار FastStream v$1 متاح الآن (الإصدار الحالي v$2). هل تريد التحديث؟"
+    },
+    "options_update_go": {
+        "message": "انقلني إلى GitHub"
+    },
+    "options_update_no": {
+        "message": "تجاهل هذا التحديث"
+    },
+    "options_reset_search": {
+        "message": "إعادة الضبط"
+    },
+    "options_video_header": {
+        "message": "خيارات الفيديو"
+    },
+    "options_video_body": {
+        "message": "يطبّق مرشّحات CSS على الفيديو. لا يعمل مع وضع صورة داخل صورة."
+    },
+    "options_video_zoom": {
+        "message": "تكبير الفيديو"
+    },
+    "options_video_delay": {
+        "message": "تأخير الفيديو"
+    },
+    "options_video_brightness": {
+        "message": "السطوع"
+    },
+    "options_video_contrast": {
+        "message": "التباين"
+    },
+    "options_video_saturation": {
+        "message": "التشبّع"
+    },
+    "options_video_grayscale": {
+        "message": "تدرّج رمادي"
+    },
+    "options_video_sepia": {
+        "message": "بني داكن"
+    },
+    "options_video_invert": {
+        "message": "عكس الألوان"
+    },
+    "options_video_hue": {
+        "message": "تدوير درجة اللون"
+    },
+    "options_video_aspect_ratio": {
+        "message": "نسبة العرض إلى الارتفاع"
+    },
+    "options_video_daltonizer_type": {
+        "message": "تصحيح عمى الألوان"
+    },
+    "options_video_daltonizer_strength": {
+        "message": "الشدة"
+    },
+    "options_video_daltonizer_none": {
+        "message": "بلا"
+    },
+    "options_video_daltonizer_protanomaly": {
+        "message": "ضعف رؤية الأحمر"
+    },
+    "options_video_daltonizer_deuteranomaly": {
+        "message": "ضعف رؤية الأخضر"
+    },
+    "options_video_daltonizer_tritanomaly": {
+        "message": "ضعف رؤية الأزرق"
+    },
+    "options_general_header": {
+        "message": "الخيارات العامة"
+    },
+    "options_general_predownload": {
+        "message": "تنزيل الفيديو كاملًا مسبقًا في الخلفية إن أمكن"
+    },
+    "options_general_targetspeed": {
+        "message": "سرعة التنزيل المستهدفة للتنزيل المسبق"
+    },
+    "options_general_maxsize": {
+        "message": "الحد الأقصى لحجم الفيديو المنزّل مسبقًا"
+    },
+    "options_general_previewenabled": {
+        "message": "إظهار معاينة عند التمرير فوق شريط الوقت"
+    },
+    "options_general_analyze": {
+        "message": "تحليل الفيديوهات المتتالية تلقائيًا لاكتشاف المقدمات والخاتمات\n(عطّله إذا واجهت مشكلات في أداء المعالج)"
+    },
+    "options_general_storeprogress": {
+        "message": "تشغيل الفيديوهات من آخر موضع شوهد"
+    },
+    "options_general_autosub": {
+        "message": "تفعيل أفضل مسار ترجمة متاح تلقائيًا\n(غيّر اللغة الافتراضية من إعدادات الترجمة)"
+    },
+    "options_general_stream": {
+        "message": "استخدام المشغّل لتشغيل بث HLS/DASH عند فتح روابط قوائم التشغيل (.m3u8/.mpd)"
+    },
+    "options_general_mp4": {
+        "message": "استخدام المشغّل لتشغيل فيديوهات MP4 عند فتح روابط الفيديو (.mp4)"
+    },
+    "options_general_seekstep": {
+        "message": "مقدار خطوة الانتقال الأساسية لاختصار المفاتيح (بالثواني)"
+    },
+    "options_general_replace_delay": {
+        "message": "التأخير قبل استبدال المشغّل تلقائيًا (بالمللي ثانية)"
+    },
+    "options_general_autoplayyt": {
+        "message": "تشغيل فيديوهات YouTube تلقائيًا إن أمكن"
+    },
+    "options_general_autoplaynext": {
+        "message": "تشغيل الفيديو التالي تلقائيًا عند انتهاء الفيديو الحالي"
+    },
+    "options_general_quality": {
+        "message": "جودة الفيديو الافتراضية"
+    },
+    "options_general_clickaction": {
+        "message": "إجراء النقرة الواحدة"
+    },
+    "options_general_dblclickaction": {
+        "message": "إجراء النقرة المزدوجة"
+    },
+    "options_general_tplclickaction": {
+        "message": "إجراء النقرة الثلاثية"
+    },
+    "options_general_clickaction_nothing": {
+        "message": "لا تفعل شيئًا"
+    },
+    "options_general_clickaction_playpause": {
+        "message": "تبديل التشغيل/الإيقاف المؤقت"
+    },
+    "options_general_clickaction_fullscreen": {
+        "message": "تبديل ملء الشاشة"
+    },
+    "options_general_clickaction_windowedfullscreen": {
+        "message": "تبديل ملء النافذة"
+    },
+    "options_general_clickaction_pip": {
+        "message": "تبديل صورة داخل صورة"
+    },
+    "options_general_clickaction_hidecontrols": {
+        "message": "إخفاء عناصر التحكم"
+    },
+    "options_general_clickaction_hideplayer": {
+        "message": "إخفاء المشغّل"
+    },
+    "options_general_vischangeaction": {
+        "message": "عند تغيّر ظهور المشغّل"
+    },
+    "options_general_vischangeaction_nothing": {
+        "message": "لا تفعل شيئًا"
+    },
+    "options_general_vischangeaction_playpause": {
+        "message": "تبديل التشغيل/الإيقاف المؤقت"
+    },
+    "options_general_vischangeaction_miniplayer": {
+        "message": "تبديل المشغّل المصغّر"
+    },
+    "options_general_minipos": {
+        "message": "موضع المشغّل المصغّر"
+    },
+    "options_general_minipos_topleft": {
+        "message": "أعلى اليسار"
+    },
+    "options_general_minipos_topright": {
+        "message": "أعلى اليمين"
+    },
+    "options_general_minipos_bottomleft": {
+        "message": "أسفل اليسار"
+    },
+    "options_general_minipos_bottomright": {
+        "message": "أسفل اليمين"
+    },
+    "options_general_minisize": {
+        "message": "حجم المشغّل المصغّر"
+    },
+    "options_general_color_theme": {
+        "message": "سمة ألوان المشغّل"
+    },
+    "options_general_color_theme_default": {
+        "message": "داكن افتراضي"
+    },
+    "options_general_color_theme_arctic": {
+        "message": "فاتح قطبي"
+    },
+    "options_general_color_theme_ocean": {
+        "message": "أزرق المحيط"
+    },
+    "options_general_color_theme_neon": {
+        "message": "ليل النيون"
+    },
+    "options_general_color_theme_contrast": {
+        "message": "تباين عالٍ"
+    },
+    "options_general_color_theme_sunset": {
+        "message": "وهج الغروب"
+    },
+    "options_general_color_theme_forest": {
+        "message": "ليل الغابة"
+    },
+    "options_general_color_theme_slate": {
+        "message": "أحادي رمادي"
+    },
+    "options_general_color_theme_amethyst": {
+        "message": "ضباب الجمشت"
+    },
+    "options_general_color_theme_desert": {
+        "message": "رمال الصحراء"
+    },
+    "options_general_color_theme_mint": {
+        "message": "نعناع منعش"
+    },
+    "options_general_vischangeaction_pip": {
+        "message": "تبديل صورة داخل صورة"
+    },
+    "options_general_ytclient": {
+        "message": "عميل YouTube المستخدم. جرّب تغييره إذا واجهت مشكلات."
+    },
+    "options_export_header": {
+        "message": "استيراد/تصدير الإعدادات"
+    },
+    "options_import": {
+        "message": "استيراد الإعدادات من ملف"
+    },
+    "options_export": {
+        "message": "تصدير الإعدادات إلى ملف"
+    },
+    "options_keybinds_header": {
+        "message": "اختصارات لوحة المفاتيح"
+    },
+    "options_keybinds_body": {
+        "message": "لا تعمل الاختصارات إلا عندما يكون المشغّل في وضع التركيز."
+    },
+    "options_keybinds_reset": {
+        "message": "إعادة الضبط إلى الافتراضي"
+    },
+    "options_autourl_header": {
+        "message": "روابط التفعيل التلقائي"
+    },
+    "options_autourl_body": {
+        "message": "ستُفعَّل الإضافة تلقائيًا عند زيارة هذه الروابط وتُعطَّل عند مغادرتها. رابط واحد في كل سطر، وتُطابَق أيضًا الصفحات التي تبدأ بذلك الرابط. للتعابير النمطية، ابدأ السطر بعلامة التلدة (~). تعبير نمطي واحد في كل سطر. لاستثناء مواقع، ابدأ السطر بعلامة التعجب (!)."
+    },
+    "options_autourl_hint": {
+        "message": "تلميح: اختبر التعابير النمطية على"
+    },
+    "options_pattern_header": {
+        "message": "أنماط المصادر المخصّصة"
+    },
+    "options_pattern_body": {
+        "message": "تُستخدم هذه الأنماط لاكتشاف مصادر فيديو مخصّصة في صفحات الويب. تُطبَّق بالترتيب، ويُستخدم أول تطابق. للمستخدمين المتقدمين فقط."
+    },
+    "options_help_header": {
+        "message": "المساعدة"
+    },
+    "options_help_welcome": {
+        "message": "صفحة الترحيب"
+    },
+    "options_help_issues": {
+        "message": "متتبّع المشكلات"
+    },
+    "subtitles_settings_fontFamily": {
+        "message": "نوع الخط"
+    },
+    "subtitles_settings_fontWeight": {
+        "message": "سماكة الخط"
+    },
+    "subtitles_settings_fontSize": {
+        "message": "حجم الخط"
+    },
+    "subtitles_settings_color": {
+        "message": "لون الخط"
+    },
+    "subtitles_settings_background": {
+        "message": "لون الخلفية"
+    },
+    "subtitles_settings_outlineColor": {
+        "message": "لون الحدّ"
+    },
+    "subtitles_settings_outlineWidth": {
+        "message": "عرض الحدّ"
+    },
+    "subtitles_settings_defaultLanguage": {
+        "message": "اللغة"
+    },
+    "subtitles_settings_bottomMargin": {
+        "message": "الهامش السفلي"
+    },
+    "yes": {
+        "message": "نعم"
+    },
+    "no": {
+        "message": "لا"
+    },
+    "ok": {
+        "message": "حسنًا"
+    },
+    "cancel": {
+        "message": "إلغاء"
+    },
+    "error_popup": {
+        "message": "خطأ: $1"
+    },
+    "error_popup_body": {
+        "message": "يُرجى الإبلاغ عن هذا الخطأ للمطورين على https://github.com/Andrews54757/FastStream/issues مع تتبع المكدّس أدناه:"
+    },
+    "error_popup_send": {
+        "message": "الإبلاغ عن الخطأ"
+    },
+    "yt_error_login_required": {
+        "message": "عذرًا! لا يدعم FastStream الفيديوهات التي تتطلب تسجيل الدخول إلى YouTube."
+    },
+    "player_outofstorage": {
+        "message": "تحذير: متصفحك لا يدعم ميزات تخزين الملفات بالكامل. قد يكون السبب نفاد مساحة التخزين في المتصفح أو عدم إعادة تشغيله منذ مدة طويلة. قد لا تعمل بعض الميزات كما هو متوقع."
+    },
+    "yterror_popup_body": {
+        "message": "يفتقد FastStream إلى إذن userScript المطلوب لتشغيل فيديوهات YouTube!"
+    },
+    "yterror_popup": {
+        "message": "خطأ في إذن YouTube"
+    },
+    "yterror_fix": {
+        "message": "إصلاح الإذن"
+    },
+    "yterror_permission_granted": {
+        "message": "تم منح الإذن! يُرجى إعادة تحميل الصفحة لتشغيل فيديوهات YouTube."
+    },
+    "ytslowdown_popup": {
+        "message": "تنبيه بطء YouTube"
+    },
+    "ytslowdown_popup_body": {
+        "message": "بسبب تغييرات من YouTube، قد تلاحظ بطئًا في التحميل الأولي للفيديوهات. والسبب أن YouTube يفرض الآن تأخيرًا للإعلانات، وعلى FastStream انتظاره قبل أن يبدأ تحميل الفيديو. للأسف، لا يوجد حل بديل لهذه المشكلة. شكرًا لتفهّمك."
+    },
+    "ytslowdown_ok": {
+        "message": "حسنًا"
+    }
+}
